@@ -1,0 +1,16 @@
+{
+ "labels": [
+  "negative",
+  "neutral",
+  "positive"
+ ],
+ "criteria": {
+  "negative": "Negative",
+  "neutral": "Neutral",
+  "positive": "Positive"
+ },
+ "instructions": "What is the sentiment of this sentence for the company's investors?",
+ "prefix": "Sentence from a financial news article: ",
+ "in_domain": false,
+ "source": "phrasebank"
+}

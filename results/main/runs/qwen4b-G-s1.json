@@ -1,0 +1,14 @@
+{
+ "run": "qwen4b-G-s1",
+ "device": "cuda",
+ "banking77_n": 5000,
+ "bitext_n": 5000,
+ "tw_sentiment_n": 5000,
+ "tw_topic_n": 5000,
+ "cfpb_n": 5000,
+ "steps": 1563,
+ "train_seconds": 1566.42170222383,
+ "loss_first50": 0.3807349605858326,
+ "loss_last50": 0.13082335454266286,
+ "n_examples": 25000
+}

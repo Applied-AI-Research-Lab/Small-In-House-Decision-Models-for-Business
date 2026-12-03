@@ -1,0 +1,17 @@
+2026-10-18 09:41:46,938 api INFO provider=pplx_api endpoint=https://api.perplexity.ai/v1/decisions model=pplx-decider-v1.1-27b concurrency=8
+2026-10-18 09:41:46,985 runner INFO pplx_api banking77/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/banking77/test.jsonl
+2026-10-18 09:44:00,232 api INFO done results/main/raw/pplx_api/banking77/test.jsonl (0 errors)
+2026-10-18 09:44:00,260 runner INFO pplx_api bitext/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/bitext/test.jsonl
+2026-10-18 09:46:12,954 api INFO done results/main/raw/pplx_api/bitext/test.jsonl (0 errors)
+2026-10-18 09:46:12,972 runner INFO pplx_api tw_sentiment/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/tw_sentiment/test.jsonl
+2026-10-18 09:48:28,237 api INFO done results/main/raw/pplx_api/tw_sentiment/test.jsonl (0 errors)
+2026-10-18 09:48:28,259 runner INFO pplx_api tw_topic/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/tw_topic/test.jsonl
+2026-10-18 09:50:44,485 api INFO done results/main/raw/pplx_api/tw_topic/test.jsonl (0 errors)
+2026-10-18 09:50:44,528 runner INFO pplx_api cfpb/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/cfpb/test.jsonl
+2026-10-18 09:52:58,342 api INFO done results/main/raw/pplx_api/cfpb/test.jsonl (0 errors)
+2026-10-18 09:52:58,354 runner INFO pplx_api phrasebank/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/phrasebank/test.jsonl
+2026-10-18 09:55:13,430 api INFO done results/main/raw/pplx_api/phrasebank/test.jsonl (0 errors)
+2026-10-18 09:55:13,439 runner INFO pplx_api fomc/test: 494 records, 494 pending (shard 0/1) -> results/main/raw/pplx_api/fomc/test.jsonl
+2026-10-18 09:56:22,041 api INFO done results/main/raw/pplx_api/fomc/test.jsonl (0 errors)
+2026-10-18 09:56:22,107 runner INFO pplx_api clinc150/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/pplx_api/clinc150/test.jsonl
+2026-10-18 09:58:35,809 api INFO done results/main/raw/pplx_api/clinc150/test.jsonl (0 errors)

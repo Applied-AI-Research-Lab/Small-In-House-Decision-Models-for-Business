@@ -1,0 +1,104 @@
+2026-10-18 09:49:47,642 queue INFO GPU 1: starting qwen0.8b-base
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7928.51it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 09:51:01,199 student INFO qwen0.8b-base banking77/val evaluated
+2026-10-18 09:52:55,205 student INFO qwen0.8b-base banking77/test evaluated
+2026-10-18 09:53:32,933 student INFO qwen0.8b-base bitext/val evaluated
+2026-10-18 09:54:45,638 student INFO qwen0.8b-base bitext/test evaluated
+2026-10-18 09:54:53,024 student INFO qwen0.8b-base tw_sentiment/val evaluated
+2026-10-18 09:55:03,451 student INFO qwen0.8b-base tw_sentiment/test evaluated
+2026-10-18 09:55:35,926 student INFO qwen0.8b-base tw_topic/val evaluated
+2026-10-18 09:56:31,230 student INFO qwen0.8b-base tw_topic/test evaluated
+2026-10-18 09:57:11,351 student INFO qwen0.8b-base cfpb/val evaluated
+2026-10-18 09:58:26,339 student INFO qwen0.8b-base cfpb/test evaluated
+2026-10-18 09:58:36,687 student INFO qwen0.8b-base phrasebank/test evaluated
+2026-10-18 09:58:41,992 student INFO qwen0.8b-base fomc/test evaluated
+2026-10-18 10:01:22,898 student INFO qwen0.8b-base clinc150/test evaluated
+2026-10-18 10:01:22,910 student INFO done qwen0.8b-base
+2026-10-18 10:01:24,276 queue INFO GPU 1: starting qwen2b-base
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7976.05it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 10:02:39,313 student INFO qwen2b-base banking77/val evaluated
+2026-10-18 10:04:33,564 student INFO qwen2b-base banking77/test evaluated
+2026-10-18 10:05:11,362 student INFO qwen2b-base bitext/val evaluated
+2026-10-18 10:06:23,931 student INFO qwen2b-base bitext/test evaluated
+2026-10-18 10:06:30,626 student INFO qwen2b-base tw_sentiment/val evaluated
+2026-10-18 10:06:40,369 student INFO qwen2b-base tw_sentiment/test evaluated
+2026-10-18 10:07:23,743 student INFO qwen2b-base tw_topic/val evaluated
+2026-10-18 10:08:43,617 student INFO qwen2b-base tw_topic/test evaluated
+2026-10-18 10:09:37,195 student INFO qwen2b-base cfpb/val evaluated
+2026-10-18 10:11:23,644 student INFO qwen2b-base cfpb/test evaluated
+2026-10-18 10:11:33,905 student INFO qwen2b-base phrasebank/test evaluated
+2026-10-18 10:11:39,410 student INFO qwen2b-base fomc/test evaluated
+2026-10-18 10:14:19,056 student INFO qwen2b-base clinc150/test evaluated
+2026-10-18 10:14:19,068 student INFO done qwen2b-base
+2026-10-18 10:14:20,502 queue INFO GPU 1: starting qwen4b-base
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 676.12it/s]
+
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 426/426 [00:00<00:00, 8275.09it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 10:15:56,788 student INFO qwen4b-base banking77/val evaluated
+2026-10-18 10:18:33,204 student INFO qwen4b-base banking77/test evaluated
+2026-10-18 10:19:23,190 student INFO qwen4b-base bitext/val evaluated
+2026-10-18 10:21:00,084 student INFO qwen4b-base bitext/test evaluated
+2026-10-18 10:21:11,318 student INFO qwen4b-base tw_sentiment/val evaluated
+2026-10-18 10:21:29,214 student INFO qwen4b-base tw_sentiment/test evaluated
+2026-10-18 10:23:00,118 student INFO qwen4b-base tw_topic/val evaluated
+2026-10-18 10:25:53,872 student INFO qwen4b-base tw_topic/test evaluated
+2026-10-18 10:27:43,563 student INFO qwen4b-base cfpb/val evaluated
+2026-10-18 10:31:28,846 student INFO qwen4b-base cfpb/test evaluated
+2026-10-18 10:31:45,441 student INFO qwen4b-base phrasebank/test evaluated
+2026-10-18 10:31:55,852 student INFO qwen4b-base fomc/test evaluated
+2026-10-18 10:35:38,828 student INFO qwen4b-base clinc150/test evaluated
+2026-10-18 10:35:38,840 student INFO done qwen4b-base
+2026-10-18 10:35:40,414 queue INFO GPU 1: starting gemmaE2b-base
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  48%|████▊     | 944/1951 [00:00<00:00, 9436.09it/s]
+Loading weights:  98%|█████████▊| 1905/1951 [00:00<00:00, 9532.14it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9548.99it/s]
+2026-10-18 10:36:47,703 student INFO gemmaE2b-base banking77/val evaluated
+2026-10-18 10:38:30,900 student INFO gemmaE2b-base banking77/test evaluated
+2026-10-18 10:39:03,659 student INFO gemmaE2b-base bitext/val evaluated
+2026-10-18 10:40:05,211 student INFO gemmaE2b-base bitext/test evaluated
+2026-10-18 10:40:10,908 student INFO gemmaE2b-base tw_sentiment/val evaluated
+2026-10-18 10:40:19,364 student INFO gemmaE2b-base tw_sentiment/test evaluated
+2026-10-18 10:40:41,282 student INFO gemmaE2b-base tw_topic/val evaluated
+2026-10-18 10:41:19,955 student INFO gemmaE2b-base tw_topic/test evaluated
+2026-10-18 10:41:48,216 student INFO gemmaE2b-base cfpb/val evaluated
+2026-10-18 10:42:48,646 student INFO gemmaE2b-base cfpb/test evaluated
+2026-10-18 10:42:56,824 student INFO gemmaE2b-base phrasebank/test evaluated
+2026-10-18 10:43:02,897 student INFO gemmaE2b-base fomc/test evaluated
+2026-10-18 10:45:23,146 student INFO gemmaE2b-base clinc150/test evaluated
+2026-10-18 10:45:23,165 student INFO done gemmaE2b-base
+2026-10-18 10:45:24,524 queue INFO GPU 1: starting gemmaE4b-base
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  40%|████      | 835/2076 [00:00<00:00, 8333.42it/s]
+Loading weights:  80%|████████  | 1669/2076 [00:00<00:00, 8242.60it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 8345.71it/s]
+2026-10-18 10:46:57,778 student INFO gemmaE4b-base banking77/val evaluated
+2026-10-18 10:49:27,162 student INFO gemmaE4b-base banking77/test evaluated
+2026-10-18 10:50:08,619 student INFO gemmaE4b-base bitext/val evaluated
+2026-10-18 10:51:28,062 student INFO gemmaE4b-base bitext/test evaluated
+2026-10-18 10:51:38,235 student INFO gemmaE4b-base tw_sentiment/val evaluated
+2026-10-18 10:51:54,972 student INFO gemmaE4b-base tw_sentiment/test evaluated
+2026-10-18 10:52:33,548 student INFO gemmaE4b-base tw_topic/val evaluated
+2026-10-18 10:53:47,796 student INFO gemmaE4b-base tw_topic/test evaluated
+2026-10-18 10:54:39,598 student INFO gemmaE4b-base cfpb/val evaluated
+2026-10-18 10:56:32,391 student INFO gemmaE4b-base cfpb/test evaluated
+2026-10-18 10:56:47,588 student INFO gemmaE4b-base phrasebank/test evaluated
+2026-10-18 10:56:58,071 student INFO gemmaE4b-base fomc/test evaluated
+2026-10-18 11:01:03,006 student INFO gemmaE4b-base clinc150/test evaluated
+2026-10-18 11:01:03,025 student INFO done gemmaE4b-base
+2026-10-18 11:01:04,455 queue INFO GPU 1: all runs finished

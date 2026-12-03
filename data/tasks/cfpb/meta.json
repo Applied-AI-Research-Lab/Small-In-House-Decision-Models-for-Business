@@ -1,0 +1,32 @@
+{
+ "labels": [
+  "checking_or_savings_account",
+  "credit_card",
+  "credit_reporting_or_other_personal_consumer_reports",
+  "debt_collection",
+  "debt_or_credit_management",
+  "money_transfer_virtual_currency_or_money_service",
+  "mortgage",
+  "payday_loan_title_loan_personal_loan_or_advance_loan",
+  "prepaid_card",
+  "student_loan",
+  "vehicle_loan_or_lease"
+ ],
+ "criteria": {
+  "checking_or_savings_account": "Checking or savings account: checking, savings, CDs and other deposit accounts.",
+  "credit_card": "Credit card: credit cards and store cards.",
+  "credit_reporting_or_other_personal_consumer_reports": "Credit reporting or other personal consumer reports: credit reports, credit scores and consumer reports.",
+  "debt_collection": "Debt collection: attempts to collect a debt.",
+  "debt_or_credit_management": "Debt or credit management: debt settlement, credit repair and debt management services.",
+  "money_transfer_virtual_currency_or_money_service": "Money transfer, virtual currency, or money service: money transfers, virtual currency, check cashing.",
+  "mortgage": "Mortgage: mortgages and home equity loans.",
+  "payday_loan_title_loan_personal_loan_or_advance_loan": "Payday loan, title loan, personal loan, or advance loan: payday, title, installment and personal loans.",
+  "prepaid_card": "Prepaid card: prepaid and gift cards.",
+  "student_loan": "Student loan: federal and private student loans.",
+  "vehicle_loan_or_lease": "Vehicle loan or lease: auto loans and leases."
+ },
+ "instructions": "Which financial product is this consumer complaint about?",
+ "prefix": "Consumer complaint narrative: ",
+ "in_domain": true,
+ "source": "cfpb"
+}

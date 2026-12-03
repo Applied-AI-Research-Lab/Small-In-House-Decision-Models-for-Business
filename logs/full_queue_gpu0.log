@@ -1,0 +1,850 @@
+2026-10-18 11:57:31,262 queue INFO GPU 0: starting gemmaE2b-M-clef-s1
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  48%|████▊     | 931/1951 [00:00<00:00, 9279.96it/s]
+Loading weights:  96%|█████████▌| 1870/1951 [00:00<00:00, 9343.37it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9338.89it/s]
+2026-10-18 11:57:43,819 student INFO gemmaE2b-M-clef-s1: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2026-10-18 11:58:36,155 student INFO step 0/3438 loss 2.0782
+2026-10-18 11:59:17,071 student INFO step 50/3438 loss 0.5328
+2026-10-18 11:59:53,313 student INFO step 100/3438 loss 0.2905
+2026-10-18 12:00:31,307 student INFO step 150/3438 loss 0.2938
+2026-10-18 12:01:11,976 student INFO step 200/3438 loss 0.3624
+2026-10-18 12:01:51,962 student INFO step 250/3438 loss 0.3336
+2026-10-18 12:02:28,770 student INFO step 300/3438 loss 0.3193
+2026-10-18 12:03:10,515 student INFO step 350/3438 loss 0.3167
+2026-10-18 12:03:53,989 student INFO step 400/3438 loss 0.3057
+2026-10-18 12:04:33,623 student INFO step 450/3438 loss 0.2644
+2026-10-18 12:05:11,603 student INFO step 500/3438 loss 0.2573
+2026-10-18 12:05:46,742 student INFO step 550/3438 loss 0.2116
+2026-10-18 12:06:23,340 student INFO step 600/3438 loss 0.2408
+2026-10-18 12:07:02,160 student INFO step 650/3438 loss 0.2436
+2026-10-18 12:07:40,053 student INFO step 700/3438 loss 0.2478
+2026-10-18 12:08:16,460 student INFO step 750/3438 loss 0.2330
+2026-10-18 12:08:53,650 student INFO step 800/3438 loss 0.2046
+2026-10-18 12:09:31,908 student INFO step 850/3438 loss 0.2104
+2026-10-18 12:10:12,897 student INFO step 900/3438 loss 0.1999
+2026-10-18 12:10:52,890 student INFO step 950/3438 loss 0.1965
+2026-10-18 12:11:25,669 student INFO step 1000/3438 loss 0.1743
+2026-10-18 12:12:03,913 student INFO step 1050/3438 loss 0.1800
+2026-10-18 12:12:39,657 student INFO step 1100/3438 loss 0.1759
+2026-10-18 12:13:14,862 student INFO step 1150/3438 loss 0.2060
+2026-10-18 12:13:48,665 student INFO step 1200/3438 loss 0.1900
+2026-10-18 12:14:28,025 student INFO step 1250/3438 loss 0.1702
+2026-10-18 12:15:07,307 student INFO step 1300/3438 loss 0.1676
+2026-10-18 12:15:47,119 student INFO step 1350/3438 loss 0.1824
+2026-10-18 12:16:26,636 student INFO step 1400/3438 loss 0.1620
+2026-10-18 12:17:04,492 student INFO step 1450/3438 loss 0.1861
+2026-10-18 12:17:43,811 student INFO step 1500/3438 loss 0.1496
+2026-10-18 12:18:19,882 student INFO step 1550/3438 loss 0.1726
+2026-10-18 12:18:55,461 student INFO step 1600/3438 loss 0.1604
+2026-10-18 12:19:34,079 student INFO step 1650/3438 loss 0.1640
+2026-10-18 12:20:04,768 student INFO step 1700/3438 loss 0.1684
+2026-10-18 12:20:45,158 student INFO step 1750/3438 loss 0.1465
+2026-10-18 12:21:23,353 student INFO step 1800/3438 loss 0.1416
+2026-10-18 12:22:02,976 student INFO step 1850/3438 loss 0.1712
+2026-10-18 12:22:38,162 student INFO step 1900/3438 loss 0.1333
+2026-10-18 12:23:10,528 student INFO step 1950/3438 loss 0.1491
+2026-10-18 12:23:44,363 student INFO step 2000/3438 loss 0.1634
+2026-10-18 12:24:25,273 student INFO step 2050/3438 loss 0.1287
+2026-10-18 12:25:00,281 student INFO step 2100/3438 loss 0.1318
+2026-10-18 12:25:36,045 student INFO step 2150/3438 loss 0.1388
+2026-10-18 12:26:11,484 student INFO step 2200/3438 loss 0.1275
+2026-10-18 12:26:53,053 student INFO step 2250/3438 loss 0.1322
+2026-10-18 12:27:28,401 student INFO step 2300/3438 loss 0.1512
+2026-10-18 12:28:06,834 student INFO step 2350/3438 loss 0.1126
+2026-10-18 12:28:47,650 student INFO step 2400/3438 loss 0.1302
+2026-10-18 12:29:28,305 student INFO step 2450/3438 loss 0.1259
+2026-10-18 12:30:02,045 student INFO step 2500/3438 loss 0.1269
+2026-10-18 12:30:38,257 student INFO step 2550/3438 loss 0.1095
+2026-10-18 12:31:14,427 student INFO step 2600/3438 loss 0.1337
+2026-10-18 12:31:50,400 student INFO step 2650/3438 loss 0.1096
+2026-10-18 12:32:27,053 student INFO step 2700/3438 loss 0.1370
+2026-10-18 12:33:03,886 student INFO step 2750/3438 loss 0.1556
+2026-10-18 12:33:38,050 student INFO step 2800/3438 loss 0.1417
+2026-10-18 12:34:18,270 student INFO step 2850/3438 loss 0.1227
+2026-10-18 12:35:03,056 student INFO step 2900/3438 loss 0.1205
+2026-10-18 12:35:40,343 student INFO step 2950/3438 loss 0.1174
+2026-10-18 12:36:19,857 student INFO step 3000/3438 loss 0.1160
+2026-10-18 12:36:51,325 student INFO step 3050/3438 loss 0.1099
+2026-10-18 12:37:28,792 student INFO step 3100/3438 loss 0.1292
+2026-10-18 12:38:07,462 student INFO step 3150/3438 loss 0.1201
+2026-10-18 12:38:44,865 student INFO step 3200/3438 loss 0.1254
+2026-10-18 12:39:19,782 student INFO step 3250/3438 loss 0.1160
+2026-10-18 12:39:58,184 student INFO step 3300/3438 loss 0.1339
+2026-10-18 12:40:33,855 student INFO step 3350/3438 loss 0.1132
+2026-10-18 12:41:15,276 student INFO step 3400/3438 loss 0.1261
+2026-10-18 12:41:46,112 student INFO step 3437/3438 loss 0.1265
+2026-10-18 12:43:20,924 student INFO gemmaE2b-M-clef-s1 banking77/val evaluated
+2026-10-18 12:46:22,945 student INFO gemmaE2b-M-clef-s1 banking77/test evaluated
+2026-10-18 12:47:21,969 student INFO gemmaE2b-M-clef-s1 bitext/val evaluated
+2026-10-18 12:49:16,885 student INFO gemmaE2b-M-clef-s1 bitext/test evaluated
+2026-10-18 12:49:28,788 student INFO gemmaE2b-M-clef-s1 tw_sentiment/val evaluated
+2026-10-18 12:49:48,400 student INFO gemmaE2b-M-clef-s1 tw_sentiment/test evaluated
+2026-10-18 12:51:06,383 student INFO gemmaE2b-M-clef-s1 tw_topic/val evaluated
+2026-10-18 12:53:37,443 student INFO gemmaE2b-M-clef-s1 tw_topic/test evaluated
+2026-10-18 12:55:26,409 student INFO gemmaE2b-M-clef-s1 cfpb/val evaluated
+2026-10-18 12:59:10,220 student INFO gemmaE2b-M-clef-s1 cfpb/test evaluated
+2026-10-18 12:59:29,079 student INFO gemmaE2b-M-clef-s1 phrasebank/test evaluated
+2026-10-18 12:59:39,873 student INFO gemmaE2b-M-clef-s1 fomc/test evaluated
+2026-10-18 13:03:47,066 student INFO gemmaE2b-M-clef-s1 clinc150/test evaluated
+2026-10-18 13:03:47,081 student INFO done gemmaE2b-M-clef-s1
+2026-10-18 13:03:54,775 queue INFO GPU 0: starting gemmaE2b-M-clef-s2
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  49%|████▉     | 956/1951 [00:00<00:00, 9557.78it/s]
+Loading weights:  99%|█████████▉| 1938/1951 [00:00<00:00, 9710.61it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9710.33it/s]
+2026-10-18 13:04:07,107 student INFO gemmaE2b-M-clef-s2: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2026-10-18 13:04:59,710 student INFO step 0/3438 loss 1.0643
+2026-10-18 13:05:43,433 student INFO step 50/3438 loss 0.5448
+2026-10-18 13:06:21,977 student INFO step 100/3438 loss 0.3523
+2026-10-18 13:06:57,316 student INFO step 150/3438 loss 0.3214
+2026-10-18 13:07:36,796 student INFO step 200/3438 loss 0.3022
+2026-10-18 13:08:14,724 student INFO step 250/3438 loss 0.3087
+2026-10-18 13:08:54,183 student INFO step 300/3438 loss 0.2613
+2026-10-18 13:09:28,243 student INFO step 350/3438 loss 0.2366
+2026-10-18 13:10:11,483 student INFO step 400/3438 loss 0.2443
+2026-10-18 13:10:51,788 student INFO step 450/3438 loss 0.2636
+2026-10-18 13:11:27,038 student INFO step 500/3438 loss 0.2537
+2026-10-18 13:12:05,735 student INFO step 550/3438 loss 0.2357
+2026-10-18 13:12:43,787 student INFO step 600/3438 loss 0.2031
+2026-10-18 13:13:18,869 student INFO step 650/3438 loss 0.2434
+2026-10-18 13:13:54,890 student INFO step 700/3438 loss 0.2205
+2026-10-18 13:14:31,530 student INFO step 750/3438 loss 0.2397
+2026-10-18 13:15:11,837 student INFO step 800/3438 loss 0.2363
+2026-10-18 13:15:46,334 student INFO step 850/3438 loss 0.2176
+2026-10-18 13:16:23,643 student INFO step 900/3438 loss 0.1891
+2026-10-18 13:17:00,078 student INFO step 950/3438 loss 0.1916
+2026-10-18 13:17:38,978 student INFO step 1000/3438 loss 0.1920
+2026-10-18 13:18:14,964 student INFO step 1050/3438 loss 0.1697
+2026-10-18 13:18:54,505 student INFO step 1100/3438 loss 0.1657
+2026-10-18 13:19:30,659 student INFO step 1150/3438 loss 0.1717
+2026-10-18 13:20:09,579 student INFO step 1200/3438 loss 0.1834
+2026-10-18 13:20:44,451 student INFO step 1250/3438 loss 0.1662
+2026-10-18 13:21:22,977 student INFO step 1300/3438 loss 0.1704
+2026-10-18 13:21:59,604 student INFO step 1350/3438 loss 0.1516
+2026-10-18 13:22:34,548 student INFO step 1400/3438 loss 0.1772
+2026-10-18 13:23:10,319 student INFO step 1450/3438 loss 0.1614
+2026-10-18 13:23:48,150 student INFO step 1500/3438 loss 0.1735
+2026-10-18 13:24:25,900 student INFO step 1550/3438 loss 0.1689
+2026-10-18 13:24:58,974 student INFO step 1600/3438 loss 0.1509
+2026-10-18 13:25:37,963 student INFO step 1650/3438 loss 0.1622
+2026-10-18 13:26:08,554 student INFO step 1700/3438 loss 0.1627
+2026-10-18 13:26:48,636 student INFO step 1750/3438 loss 0.1380
+2026-10-18 13:27:27,063 student INFO step 1800/3438 loss 0.1402
+2026-10-18 13:28:09,861 student INFO step 1850/3438 loss 0.1388
+2026-10-18 13:28:45,585 student INFO step 1900/3438 loss 0.1619
+2026-10-18 13:29:24,206 student INFO step 1950/3438 loss 0.1134
+2026-10-18 13:30:01,426 student INFO step 2000/3438 loss 0.1597
+2026-10-18 13:30:43,780 student INFO step 2050/3438 loss 0.1355
+2026-10-18 13:31:19,566 student INFO step 2100/3438 loss 0.1335
+2026-10-18 13:31:53,396 student INFO step 2150/3438 loss 0.1644
+2026-10-18 13:32:29,613 student INFO step 2200/3438 loss 0.1457
+2026-10-18 13:33:05,645 student INFO step 2250/3438 loss 0.1742
+2026-10-18 13:33:43,968 student INFO step 2300/3438 loss 0.1386
+2026-10-18 13:34:22,359 student INFO step 2350/3438 loss 0.1189
+2026-10-18 13:34:58,079 student INFO step 2400/3438 loss 0.1612
+2026-10-18 13:35:39,514 student INFO step 2450/3438 loss 0.1327
+2026-10-18 13:36:17,372 student INFO step 2500/3438 loss 0.1133
+2026-10-18 13:36:56,958 student INFO step 2550/3438 loss 0.1395
+2026-10-18 13:37:39,714 student INFO step 2600/3438 loss 0.1142
+2026-10-18 13:38:20,383 student INFO step 2650/3438 loss 0.1292
+2026-10-18 13:38:58,999 student INFO step 2700/3438 loss 0.1403
+2026-10-18 13:39:30,566 student INFO step 2750/3438 loss 0.1203
+2026-10-18 13:40:04,865 student INFO step 2800/3438 loss 0.1263
+2026-10-18 13:40:43,905 student INFO step 2850/3438 loss 0.1266
+2026-10-18 13:41:23,134 student INFO step 2900/3438 loss 0.0889
+2026-10-18 13:42:04,946 student INFO step 2950/3438 loss 0.1098
+2026-10-18 13:42:40,736 student INFO step 3000/3438 loss 0.1299
+2026-10-18 13:43:19,601 student INFO step 3050/3438 loss 0.1020
+2026-10-18 13:44:04,011 student INFO step 3100/3438 loss 0.1271
+2026-10-18 13:44:42,442 student INFO step 3150/3438 loss 0.1375
+2026-10-18 13:45:15,831 student INFO step 3200/3438 loss 0.1250
+2026-10-18 13:45:47,537 student INFO step 3250/3438 loss 0.1213
+2026-10-18 13:46:25,096 student INFO step 3300/3438 loss 0.1204
+2026-10-18 13:47:00,255 student INFO step 3350/3438 loss 0.1333
+2026-10-18 13:47:36,963 student INFO step 3400/3438 loss 0.1175
+2026-10-18 13:48:04,447 student INFO step 3437/3438 loss 0.1303
+2026-10-18 13:49:39,865 student INFO gemmaE2b-M-clef-s2 banking77/val evaluated
+2026-10-18 13:52:43,781 student INFO gemmaE2b-M-clef-s2 banking77/test evaluated
+2026-10-18 13:53:44,512 student INFO gemmaE2b-M-clef-s2 bitext/val evaluated
+2026-10-18 13:55:43,702 student INFO gemmaE2b-M-clef-s2 bitext/test evaluated
+2026-10-18 13:55:55,748 student INFO gemmaE2b-M-clef-s2 tw_sentiment/val evaluated
+2026-10-18 13:56:15,478 student INFO gemmaE2b-M-clef-s2 tw_sentiment/test evaluated
+2026-10-18 13:57:32,719 student INFO gemmaE2b-M-clef-s2 tw_topic/val evaluated
+2026-10-18 13:59:59,681 student INFO gemmaE2b-M-clef-s2 tw_topic/test evaluated
+2026-10-18 14:01:48,888 student INFO gemmaE2b-M-clef-s2 cfpb/val evaluated
+2026-10-18 14:05:33,877 student INFO gemmaE2b-M-clef-s2 cfpb/test evaluated
+2026-10-18 14:05:52,811 student INFO gemmaE2b-M-clef-s2 phrasebank/test evaluated
+2026-10-18 14:06:03,593 student INFO gemmaE2b-M-clef-s2 fomc/test evaluated
+2026-10-18 14:10:14,897 student INFO gemmaE2b-M-clef-s2 clinc150/test evaluated
+2026-10-18 14:10:14,911 student INFO done gemmaE2b-M-clef-s2
+2026-10-18 14:10:22,359 queue INFO GPU 0: starting gemmaE4b-M-clef-s1
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  46%|████▌     | 950/2076 [00:00<00:00, 9477.77it/s]
+Loading weights:  92%|█████████▏| 1915/2076 [00:00<00:00, 9578.68it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 9607.55it/s]
+2026-10-18 14:10:35,754 student INFO gemmaE4b-M-clef-s1: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2026-10-18 14:11:28,188 student INFO step 0/3438 loss 0.8136
+2026-10-18 14:12:30,746 student INFO step 50/3438 loss 0.3548
+2026-10-18 14:13:26,319 student INFO step 100/3438 loss 0.2293
+2026-10-18 14:14:24,543 student INFO step 150/3438 loss 0.2324
+2026-10-18 14:15:29,230 student INFO step 200/3438 loss 0.2737
+2026-10-18 14:16:31,222 student INFO step 250/3438 loss 0.2740
+2026-10-18 14:17:28,471 student INFO step 300/3438 loss 0.2445
+2026-10-18 14:18:34,967 student INFO step 350/3438 loss 0.2120
+2026-10-18 14:19:43,024 student INFO step 400/3438 loss 0.2247
+2026-10-18 14:20:44,096 student INFO step 450/3438 loss 0.2219
+2026-10-18 14:21:44,029 student INFO step 500/3438 loss 0.2084
+2026-10-18 14:22:37,888 student INFO step 550/3438 loss 0.1779
+2026-10-18 14:23:36,157 student INFO step 600/3438 loss 0.2079
+2026-10-18 14:24:36,373 student INFO step 650/3438 loss 0.2084
+2026-10-18 14:25:34,684 student INFO step 700/3438 loss 0.2160
+2026-10-18 14:26:32,100 student INFO step 750/3438 loss 0.1914
+2026-10-18 14:27:29,484 student INFO step 800/3438 loss 0.1924
+2026-10-18 14:28:29,851 student INFO step 850/3438 loss 0.2030
+2026-10-18 14:29:35,386 student INFO step 900/3438 loss 0.1960
+2026-10-18 14:30:38,294 student INFO step 950/3438 loss 0.1757
+2026-10-18 14:31:31,100 student INFO step 1000/3438 loss 0.1663
+2026-10-18 14:32:31,242 student INFO step 1050/3438 loss 0.1514
+2026-10-18 14:33:27,823 student INFO step 1100/3438 loss 0.1522
+2026-10-18 14:34:23,682 student INFO step 1150/3438 loss 0.1898
+2026-10-18 14:35:16,947 student INFO step 1200/3438 loss 0.1726
+2026-10-18 14:36:19,361 student INFO step 1250/3438 loss 0.1509
+2026-10-18 14:37:20,264 student INFO step 1300/3438 loss 0.1612
+2026-10-18 14:38:23,008 student INFO step 1350/3438 loss 0.1749
+2026-10-18 14:39:24,868 student INFO step 1400/3438 loss 0.1495
+2026-10-18 14:40:24,643 student INFO step 1450/3438 loss 0.1612
+2026-10-18 14:41:26,771 student INFO step 1500/3438 loss 0.1372
+2026-10-18 14:42:23,801 student INFO step 1550/3438 loss 0.1523
+2026-10-18 14:43:19,918 student INFO step 1600/3438 loss 0.1502
+2026-10-18 14:44:21,961 student INFO step 1650/3438 loss 0.1537
+2026-10-18 14:45:09,681 student INFO step 1700/3438 loss 0.1385
+2026-10-18 14:46:14,128 student INFO step 1750/3438 loss 0.1437
+2026-10-18 14:47:14,884 student INFO step 1800/3438 loss 0.1308
+2026-10-18 14:48:18,269 student INFO step 1850/3438 loss 0.1390
+2026-10-18 14:49:14,034 student INFO step 1900/3438 loss 0.1128
+2026-10-18 14:50:05,329 student INFO step 1950/3438 loss 0.1310
+2026-10-18 14:50:58,185 student INFO step 2000/3438 loss 0.1481
+2026-10-18 14:52:03,962 student INFO step 2050/3438 loss 0.1172
+2026-10-18 14:53:00,682 student INFO step 2100/3438 loss 0.1158
+2026-10-18 14:53:57,444 student INFO step 2150/3438 loss 0.1237
+2026-10-18 14:54:54,074 student INFO step 2200/3438 loss 0.1252
+2026-10-18 14:56:02,079 student INFO step 2250/3438 loss 0.1258
+2026-10-18 14:56:58,007 student INFO step 2300/3438 loss 0.1387
+2026-10-18 14:57:59,134 student INFO step 2350/3438 loss 0.0980
+2026-10-18 14:59:04,888 student INFO step 2400/3438 loss 0.1236
+2026-10-18 15:00:09,445 student INFO step 2450/3438 loss 0.1089
+2026-10-18 15:01:03,096 student INFO step 2500/3438 loss 0.1106
+2026-10-18 15:02:01,167 student INFO step 2550/3438 loss 0.1014
+2026-10-18 15:02:59,035 student INFO step 2600/3438 loss 0.1163
+2026-10-18 15:03:54,072 student INFO step 2650/3438 loss 0.0973
+2026-10-18 15:04:53,748 student INFO step 2700/3438 loss 0.1273
+2026-10-18 15:05:51,183 student INFO step 2750/3438 loss 0.1412
+2026-10-18 15:06:45,896 student INFO step 2800/3438 loss 0.1274
+2026-10-18 15:07:48,847 student INFO step 2850/3438 loss 0.1123
+2026-10-18 15:08:59,042 student INFO step 2900/3438 loss 0.1125
+2026-10-18 15:09:58,558 student INFO step 2950/3438 loss 0.1133
+2026-10-18 15:11:00,126 student INFO step 3000/3438 loss 0.0999
+2026-10-18 15:11:49,116 student INFO step 3050/3438 loss 0.1062
+2026-10-18 15:12:49,031 student INFO step 3100/3438 loss 0.1239
+2026-10-18 15:13:49,744 student INFO step 3150/3438 loss 0.1092
+2026-10-18 15:14:50,131 student INFO step 3200/3438 loss 0.1088
+2026-10-18 15:15:45,402 student INFO step 3250/3438 loss 0.1067
+2026-10-18 15:16:47,005 student INFO step 3300/3438 loss 0.1071
+2026-10-18 15:17:44,148 student INFO step 3350/3438 loss 0.1135
+2026-10-18 15:18:49,527 student INFO step 3400/3438 loss 0.1219
+2026-10-18 15:19:39,377 student INFO step 3437/3438 loss 0.1057
+2026-10-18 15:21:38,223 student INFO gemmaE4b-M-clef-s1 banking77/val evaluated
+2026-10-18 15:25:28,314 student INFO gemmaE4b-M-clef-s1 banking77/test evaluated
+2026-10-18 15:26:42,729 student INFO gemmaE4b-M-clef-s1 bitext/val evaluated
+2026-10-18 15:29:08,687 student INFO gemmaE4b-M-clef-s1 bitext/test evaluated
+2026-10-18 15:29:25,451 student INFO gemmaE4b-M-clef-s1 tw_sentiment/val evaluated
+2026-10-18 15:29:55,044 student INFO gemmaE4b-M-clef-s1 tw_sentiment/test evaluated
+2026-10-18 15:31:49,715 student INFO gemmaE4b-M-clef-s1 tw_topic/val evaluated
+2026-10-18 15:35:34,880 student INFO gemmaE4b-M-clef-s1 tw_topic/test evaluated
+2026-10-18 15:38:28,939 student INFO gemmaE4b-M-clef-s1 cfpb/val evaluated
+2026-10-18 15:44:31,219 student INFO gemmaE4b-M-clef-s1 cfpb/test evaluated
+2026-10-18 15:44:58,695 student INFO gemmaE4b-M-clef-s1 phrasebank/test evaluated
+2026-10-18 15:45:15,180 student INFO gemmaE4b-M-clef-s1 fomc/test evaluated
+2026-10-18 15:50:49,146 student INFO gemmaE4b-M-clef-s1 clinc150/test evaluated
+2026-10-18 15:50:49,160 student INFO done gemmaE4b-M-clef-s1
+2026-10-18 15:50:55,296 queue INFO GPU 0: starting gemmaE4b-G-s2
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  39%|███▉      | 811/2076 [00:00<00:00, 8098.15it/s]
+Loading weights:  82%|████████▏ | 1697/2076 [00:00<00:00, 8532.54it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 8586.64it/s]
+2026-10-18 15:51:07,488 student INFO gemmaE4b-G-s2: 25000 training examples {'banking77_n': 5000, 'bitext_n': 5000, 'tw_sentiment_n': 5000, 'tw_topic_n': 5000, 'cfpb_n': 5000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2026-10-18 15:51:28,127 student INFO step 0/1563 loss 1.4042
+2026-10-18 15:52:23,388 student INFO step 50/1563 loss 0.4134
+2026-10-18 15:53:19,307 student INFO step 100/1563 loss 0.2869
+2026-10-18 15:54:25,235 student INFO step 150/1563 loss 0.2935
+2026-10-18 15:55:20,314 student INFO step 200/1563 loss 0.2392
+2026-10-18 15:56:12,515 student INFO step 250/1563 loss 0.2551
+2026-10-18 15:57:10,808 student INFO step 300/1563 loss 0.3044
+2026-10-18 15:58:06,295 student INFO step 350/1563 loss 0.2767
+2026-10-18 15:58:57,703 student INFO step 400/1563 loss 0.2019
+2026-10-18 15:59:55,652 student INFO step 450/1563 loss 0.2274
+2026-10-18 16:00:43,683 student INFO step 500/1563 loss 0.1983
+2026-10-18 16:01:47,318 student INFO step 550/1563 loss 0.2229
+2026-10-18 16:02:36,319 student INFO step 600/1563 loss 0.1777
+2026-10-18 16:03:38,570 student INFO step 650/1563 loss 0.2104
+2026-10-18 16:04:28,625 student INFO step 700/1563 loss 0.2012
+2026-10-18 16:05:22,295 student INFO step 750/1563 loss 0.1791
+2026-10-18 16:06:15,058 student INFO step 800/1563 loss 0.1742
+2026-10-18 16:07:05,415 student INFO step 850/1563 loss 0.1905
+2026-10-18 16:08:03,267 student INFO step 900/1563 loss 0.1505
+2026-10-18 16:08:58,574 student INFO step 950/1563 loss 0.1560
+2026-10-18 16:09:55,804 student INFO step 1000/1563 loss 0.1745
+2026-10-18 16:10:44,765 student INFO step 1050/1563 loss 0.1537
+2026-10-18 16:11:39,307 student INFO step 1100/1563 loss 0.1322
+2026-10-18 16:12:25,487 student INFO step 1150/1563 loss 0.1161
+2026-10-18 16:13:11,722 student INFO step 1200/1563 loss 0.1220
+2026-10-18 16:13:55,846 student INFO step 1250/1563 loss 0.1355
+2026-10-18 16:14:56,308 student INFO step 1300/1563 loss 0.1501
+2026-10-18 16:15:48,311 student INFO step 1350/1563 loss 0.1328
+2026-10-18 16:16:41,321 student INFO step 1400/1563 loss 0.1025
+2026-10-18 16:17:29,369 student INFO step 1450/1563 loss 0.1117
+2026-10-18 16:18:14,913 student INFO step 1500/1563 loss 0.0796
+2026-10-18 16:19:08,474 student INFO step 1550/1563 loss 0.1130
+2026-10-18 16:19:19,708 student INFO step 1562/1563 loss 0.0873
+2026-10-18 16:21:18,185 student INFO gemmaE4b-G-s2 banking77/val evaluated
+2026-10-18 16:25:08,086 student INFO gemmaE4b-G-s2 banking77/test evaluated
+2026-10-18 16:26:22,046 student INFO gemmaE4b-G-s2 bitext/val evaluated
+2026-10-18 16:28:47,935 student INFO gemmaE4b-G-s2 bitext/test evaluated
+2026-10-18 16:29:04,434 student INFO gemmaE4b-G-s2 tw_sentiment/val evaluated
+2026-10-18 16:29:33,999 student INFO gemmaE4b-G-s2 tw_sentiment/test evaluated
+2026-10-18 16:31:07,424 student INFO gemmaE4b-G-s2 tw_topic/val evaluated
+2026-10-18 16:34:07,676 student INFO gemmaE4b-G-s2 tw_topic/test evaluated
+2026-10-18 16:37:12,395 student INFO gemmaE4b-G-s2 cfpb/val evaluated
+2026-10-18 16:43:35,988 student INFO gemmaE4b-G-s2 cfpb/test evaluated
+2026-10-18 16:44:03,554 student INFO gemmaE4b-G-s2 phrasebank/test evaluated
+2026-10-18 16:44:20,056 student INFO gemmaE4b-G-s2 fomc/test evaluated
+2026-10-18 16:49:55,921 student INFO gemmaE4b-G-s2 clinc150/test evaluated
+2026-10-18 16:49:55,934 student INFO done gemmaE4b-G-s2
+2026-10-18 16:50:01,571 queue INFO GPU 0: starting qwen0.8b-M-clef-s2
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 6979.75it/s]
+2026-10-18 16:50:14,306 student INFO qwen0.8b-M-clef-s2: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 16:51:10,954 student INFO step 0/3438 loss 0.5734
+2026-10-18 16:51:37,807 student INFO step 50/3438 loss 0.5268
+2026-10-18 16:52:01,180 student INFO step 100/3438 loss 0.4316
+2026-10-18 16:52:23,073 student INFO step 150/3438 loss 0.4477
+2026-10-18 16:52:46,476 student INFO step 200/3438 loss 0.3772
+2026-10-18 16:53:11,974 student INFO step 250/3438 loss 0.3712
+2026-10-18 16:53:34,813 student INFO step 300/3438 loss 0.3306
+2026-10-18 16:53:56,038 student INFO step 350/3438 loss 0.2898
+2026-10-18 16:54:21,659 student INFO step 400/3438 loss 0.2753
+2026-10-18 16:54:45,054 student INFO step 450/3438 loss 0.3588
+2026-10-18 16:55:05,733 student INFO step 500/3438 loss 0.3079
+2026-10-18 16:55:28,091 student INFO step 550/3438 loss 0.2655
+2026-10-18 16:55:51,572 student INFO step 600/3438 loss 0.2263
+2026-10-18 16:56:13,481 student INFO step 650/3438 loss 0.2973
+2026-10-18 16:56:36,012 student INFO step 700/3438 loss 0.2715
+2026-10-18 16:57:00,598 student INFO step 750/3438 loss 0.2577
+2026-10-18 16:57:24,900 student INFO step 800/3438 loss 0.2296
+2026-10-18 16:57:44,538 student INFO step 850/3438 loss 0.2798
+2026-10-18 16:58:05,439 student INFO step 900/3438 loss 0.2101
+2026-10-18 16:58:27,479 student INFO step 950/3438 loss 0.2380
+2026-10-18 16:58:49,620 student INFO step 1000/3438 loss 0.2145
+2026-10-18 16:59:13,396 student INFO step 1050/3438 loss 0.1944
+2026-10-18 16:59:36,647 student INFO step 1100/3438 loss 0.2582
+2026-10-18 16:59:57,410 student INFO step 1150/3438 loss 0.2167
+2026-10-18 17:00:19,653 student INFO step 1200/3438 loss 0.2187
+2026-10-18 17:00:40,097 student INFO step 1250/3438 loss 0.1987
+2026-10-18 17:01:03,434 student INFO step 1300/3438 loss 0.2179
+2026-10-18 17:01:24,652 student INFO step 1350/3438 loss 0.1916
+2026-10-18 17:01:44,756 student INFO step 1400/3438 loss 0.1930
+2026-10-18 17:02:05,268 student INFO step 1450/3438 loss 0.2070
+2026-10-18 17:02:27,190 student INFO step 1500/3438 loss 0.1953
+2026-10-18 17:02:49,727 student INFO step 1550/3438 loss 0.1889
+2026-10-18 17:03:11,052 student INFO step 1600/3438 loss 0.1776
+2026-10-18 17:03:31,716 student INFO step 1650/3438 loss 0.1874
+2026-10-18 17:03:51,388 student INFO step 1700/3438 loss 0.1939
+2026-10-18 17:04:15,355 student INFO step 1750/3438 loss 0.1836
+2026-10-18 17:04:37,318 student INFO step 1800/3438 loss 0.1429
+2026-10-18 17:05:01,225 student INFO step 1850/3438 loss 0.1627
+2026-10-18 17:05:22,827 student INFO step 1900/3438 loss 0.1963
+2026-10-18 17:05:43,965 student INFO step 1950/3438 loss 0.1543
+2026-10-18 17:06:04,143 student INFO step 2000/3438 loss 0.1500
+2026-10-18 17:06:27,145 student INFO step 2050/3438 loss 0.1398
+2026-10-18 17:06:47,210 student INFO step 2100/3438 loss 0.1733
+2026-10-18 17:07:06,478 student INFO step 2150/3438 loss 0.1542
+2026-10-18 17:07:26,732 student INFO step 2200/3438 loss 0.1661
+2026-10-18 17:07:49,060 student INFO step 2250/3438 loss 0.1630
+2026-10-18 17:08:13,362 student INFO step 2300/3438 loss 0.1692
+2026-10-18 17:08:36,054 student INFO step 2350/3438 loss 0.1425
+2026-10-18 17:08:57,580 student INFO step 2400/3438 loss 0.1649
+2026-10-18 17:09:22,015 student INFO step 2450/3438 loss 0.1538
+2026-10-18 17:09:42,466 student INFO step 2500/3438 loss 0.1410
+2026-10-18 17:10:03,374 student INFO step 2550/3438 loss 0.1453
+2026-10-18 17:10:27,080 student INFO step 2600/3438 loss 0.1430
+2026-10-18 17:10:51,049 student INFO step 2650/3438 loss 0.1376
+2026-10-18 17:11:13,619 student INFO step 2700/3438 loss 0.1357
+2026-10-18 17:11:34,069 student INFO step 2750/3438 loss 0.1375
+2026-10-18 17:11:54,575 student INFO step 2800/3438 loss 0.1458
+2026-10-18 17:12:17,638 student INFO step 2850/3438 loss 0.1340
+2026-10-18 17:12:40,241 student INFO step 2900/3438 loss 0.1239
+2026-10-18 17:13:02,559 student INFO step 2950/3438 loss 0.1293
+2026-10-18 17:13:22,605 student INFO step 3000/3438 loss 0.1178
+2026-10-18 17:13:43,990 student INFO step 3050/3438 loss 0.1170
+2026-10-18 17:14:08,833 student INFO step 3100/3438 loss 0.1260
+2026-10-18 17:14:29,774 student INFO step 3150/3438 loss 0.1323
+2026-10-18 17:14:48,430 student INFO step 3200/3438 loss 0.1218
+2026-10-18 17:15:06,728 student INFO step 3250/3438 loss 0.1390
+2026-10-18 17:15:27,330 student INFO step 3300/3438 loss 0.1517
+2026-10-18 17:15:46,811 student INFO step 3350/3438 loss 0.1416
+2026-10-18 17:16:09,310 student INFO step 3400/3438 loss 0.0930
+2026-10-18 17:16:26,032 student INFO step 3437/3438 loss 0.1227
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 17:17:54,374 student INFO qwen0.8b-M-clef-s2 banking77/val evaluated
+2026-10-18 17:20:39,095 student INFO qwen0.8b-M-clef-s2 banking77/test evaluated
+2026-10-18 17:21:34,057 student INFO qwen0.8b-M-clef-s2 bitext/val evaluated
+2026-10-18 17:23:20,202 student INFO qwen0.8b-M-clef-s2 bitext/test evaluated
+2026-10-18 17:23:29,022 student INFO qwen0.8b-M-clef-s2 tw_sentiment/val evaluated
+2026-10-18 17:23:43,040 student INFO qwen0.8b-M-clef-s2 tw_sentiment/test evaluated
+2026-10-18 17:24:29,554 student INFO qwen0.8b-M-clef-s2 tw_topic/val evaluated
+2026-10-18 17:25:55,139 student INFO qwen0.8b-M-clef-s2 tw_topic/test evaluated
+2026-10-18 17:26:47,827 student INFO qwen0.8b-M-clef-s2 cfpb/val evaluated
+2026-10-18 17:28:31,856 student INFO qwen0.8b-M-clef-s2 cfpb/test evaluated
+2026-10-18 17:28:46,433 student INFO qwen0.8b-M-clef-s2 phrasebank/test evaluated
+2026-10-18 17:28:53,881 student INFO qwen0.8b-M-clef-s2 fomc/test evaluated
+2026-10-18 17:32:40,956 student INFO qwen0.8b-M-clef-s2 clinc150/test evaluated
+2026-10-18 17:32:40,970 student INFO done qwen0.8b-M-clef-s2
+2026-10-18 17:32:47,076 queue INFO GPU 0: starting qwen4b-G-s2
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 692.82it/s]
+
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 426/426 [00:00<00:00, 8236.33it/s]
+2026-10-18 17:32:59,289 student INFO qwen4b-G-s2: 25000 training examples {'banking77_n': 5000, 'bitext_n': 5000, 'tw_sentiment_n': 5000, 'tw_topic_n': 5000, 'cfpb_n': 5000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 17:33:20,850 student INFO step 0/1563 loss 0.6530
+2026-10-18 17:34:10,608 student INFO step 50/1563 loss 0.3064
+2026-10-18 17:35:01,015 student INFO step 100/1563 loss 0.3225
+2026-10-18 17:36:00,478 student INFO step 150/1563 loss 0.3390
+2026-10-18 17:36:50,332 student INFO step 200/1563 loss 0.2336
+2026-10-18 17:37:37,337 student INFO step 250/1563 loss 0.2115
+2026-10-18 17:38:30,371 student INFO step 300/1563 loss 0.2653
+2026-10-18 17:39:20,687 student INFO step 350/1563 loss 0.2516
+2026-10-18 17:40:07,037 student INFO step 400/1563 loss 0.1903
+2026-10-18 17:40:59,204 student INFO step 450/1563 loss 0.2446
+2026-10-18 17:41:41,583 student INFO step 500/1563 loss 0.1866
+2026-10-18 17:42:39,015 student INFO step 550/1563 loss 0.2117
+2026-10-18 17:43:22,860 student INFO step 600/1563 loss 0.1901
+2026-10-18 17:44:18,109 student INFO step 650/1563 loss 0.1890
+2026-10-18 17:45:02,699 student INFO step 700/1563 loss 0.1672
+2026-10-18 17:45:50,803 student INFO step 750/1563 loss 0.1494
+2026-10-18 17:46:38,714 student INFO step 800/1563 loss 0.1727
+2026-10-18 17:47:23,653 student INFO step 850/1563 loss 0.1527
+2026-10-18 17:48:15,564 student INFO step 900/1563 loss 0.1477
+2026-10-18 17:49:05,070 student INFO step 950/1563 loss 0.1156
+2026-10-18 17:49:55,683 student INFO step 1000/1563 loss 0.1556
+2026-10-18 17:50:39,443 student INFO step 1050/1563 loss 0.1338
+2026-10-18 17:51:27,925 student INFO step 1100/1563 loss 0.1696
+2026-10-18 17:52:08,838 student INFO step 1150/1563 loss 0.1231
+2026-10-18 17:52:50,466 student INFO step 1200/1563 loss 0.1132
+2026-10-18 17:53:29,864 student INFO step 1250/1563 loss 0.1194
+2026-10-18 17:54:25,072 student INFO step 1300/1563 loss 0.1622
+2026-10-18 17:55:11,266 student INFO step 1350/1563 loss 0.1019
+2026-10-18 17:55:58,865 student INFO step 1400/1563 loss 0.1281
+2026-10-18 17:56:41,840 student INFO step 1450/1563 loss 0.1183
+2026-10-18 17:57:22,747 student INFO step 1500/1563 loss 0.0743
+2026-10-18 17:58:10,495 student INFO step 1550/1563 loss 0.1085
+2026-10-18 17:58:20,416 student INFO step 1562/1563 loss 0.1019
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 18:00:18,493 student INFO qwen4b-G-s2 banking77/val evaluated
+2026-10-18 18:04:03,261 student INFO qwen4b-G-s2 banking77/test evaluated
+2026-10-18 18:05:16,062 student INFO qwen4b-G-s2 bitext/val evaluated
+2026-10-18 18:07:38,545 student INFO qwen4b-G-s2 bitext/test evaluated
+2026-10-18 18:07:53,725 student INFO qwen4b-G-s2 tw_sentiment/val evaluated
+2026-10-18 18:08:20,731 student INFO qwen4b-G-s2 tw_sentiment/test evaluated
+2026-10-18 18:10:24,594 student INFO qwen4b-G-s2 tw_topic/val evaluated
+2026-10-18 18:14:27,352 student INFO qwen4b-G-s2 tw_topic/test evaluated
+2026-10-18 18:17:12,378 student INFO qwen4b-G-s2 cfpb/val evaluated
+2026-10-18 18:22:59,092 student INFO qwen4b-G-s2 cfpb/test evaluated
+2026-10-18 18:23:23,992 student INFO qwen4b-G-s2 phrasebank/test evaluated
+2026-10-18 18:23:39,630 student INFO qwen4b-G-s2 fomc/test evaluated
+2026-10-18 18:28:49,381 student INFO qwen4b-G-s2 clinc150/test evaluated
+2026-10-18 18:28:49,390 student INFO done qwen4b-G-s2
+2026-10-18 18:28:55,218 queue INFO GPU 0: starting gemmaE2b-M-clef-s3
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  48%|████▊     | 935/1951 [00:00<00:00, 9308.07it/s]
+Loading weights:  97%|█████████▋| 1902/1951 [00:00<00:00, 9507.56it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 9504.75it/s]
+2026-10-18 18:29:07,827 student INFO gemmaE2b-M-clef-s3: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+2026-10-18 18:29:59,838 student INFO step 0/3438 loss 0.0024
+2026-10-18 18:30:41,911 student INFO step 50/3438 loss 0.6260
+2026-10-18 18:31:20,960 student INFO step 100/3438 loss 0.2888
+2026-10-18 18:31:57,793 student INFO step 150/3438 loss 0.3359
+2026-10-18 18:32:37,514 student INFO step 200/3438 loss 0.3447
+2026-10-18 18:33:19,864 student INFO step 250/3438 loss 0.2877
+2026-10-18 18:33:53,689 student INFO step 300/3438 loss 0.2562
+2026-10-18 18:34:29,875 student INFO step 350/3438 loss 0.2648
+2026-10-18 18:35:12,437 student INFO step 400/3438 loss 0.2320
+2026-10-18 18:35:54,081 student INFO step 450/3438 loss 0.3107
+2026-10-18 18:36:31,930 student INFO step 500/3438 loss 0.2415
+2026-10-18 18:37:10,689 student INFO step 550/3438 loss 0.2641
+2026-10-18 18:37:47,725 student INFO step 600/3438 loss 0.2127
+2026-10-18 18:38:20,392 student INFO step 650/3438 loss 0.2137
+2026-10-18 18:38:55,802 student INFO step 700/3438 loss 0.1979
+2026-10-18 18:39:30,370 student INFO step 750/3438 loss 0.2300
+2026-10-18 18:40:06,355 student INFO step 800/3438 loss 0.2140
+2026-10-18 18:40:46,582 student INFO step 850/3438 loss 0.2047
+2026-10-18 18:41:26,444 student INFO step 900/3438 loss 0.2100
+2026-10-18 18:42:03,261 student INFO step 950/3438 loss 0.1679
+2026-10-18 18:42:40,102 student INFO step 1000/3438 loss 0.1679
+2026-10-18 18:43:16,287 student INFO step 1050/3438 loss 0.1736
+2026-10-18 18:43:59,836 student INFO step 1100/3438 loss 0.1757
+2026-10-18 18:44:37,306 student INFO step 1150/3438 loss 0.1893
+2026-10-18 18:45:10,734 student INFO step 1200/3438 loss 0.2053
+2026-10-18 18:45:48,707 student INFO step 1250/3438 loss 0.1917
+2026-10-18 18:46:27,822 student INFO step 1300/3438 loss 0.1708
+2026-10-18 18:47:08,454 student INFO step 1350/3438 loss 0.1929
+2026-10-18 18:47:45,180 student INFO step 1400/3438 loss 0.1979
+2026-10-18 18:48:21,027 student INFO step 1450/3438 loss 0.1553
+2026-10-18 18:49:05,177 student INFO step 1500/3438 loss 0.1687
+2026-10-18 18:49:46,808 student INFO step 1550/3438 loss 0.1384
+2026-10-18 18:50:26,358 student INFO step 1600/3438 loss 0.1520
+2026-10-18 18:51:06,914 student INFO step 1650/3438 loss 0.1630
+2026-10-18 18:51:43,402 student INFO step 1700/3438 loss 0.1621
+2026-10-18 18:52:27,081 student INFO step 1750/3438 loss 0.1765
+2026-10-18 18:53:01,173 student INFO step 1800/3438 loss 0.1544
+2026-10-18 18:53:39,798 student INFO step 1850/3438 loss 0.1430
+2026-10-18 18:54:16,328 student INFO step 1900/3438 loss 0.1408
+2026-10-18 18:54:58,121 student INFO step 1950/3438 loss 0.1534
+2026-10-18 18:55:36,450 student INFO step 2000/3438 loss 0.1458
+2026-10-18 18:56:13,687 student INFO step 2050/3438 loss 0.1501
+2026-10-18 18:56:56,380 student INFO step 2100/3438 loss 0.1417
+2026-10-18 18:57:30,323 student INFO step 2150/3438 loss 0.1478
+2026-10-18 18:58:08,111 student INFO step 2200/3438 loss 0.1262
+2026-10-18 18:58:42,130 student INFO step 2250/3438 loss 0.1713
+2026-10-18 18:59:25,352 student INFO step 2300/3438 loss 0.1461
+2026-10-18 19:00:03,274 student INFO step 2350/3438 loss 0.1198
+2026-10-18 19:00:38,032 student INFO step 2400/3438 loss 0.1419
+2026-10-18 19:01:11,047 student INFO step 2450/3438 loss 0.1962
+2026-10-18 19:01:44,763 student INFO step 2500/3438 loss 0.1460
+2026-10-18 19:02:14,931 student INFO step 2550/3438 loss 0.1086
+2026-10-18 19:02:49,919 student INFO step 2600/3438 loss 0.1229
+2026-10-18 19:03:27,394 student INFO step 2650/3438 loss 0.1157
+2026-10-18 19:04:05,390 student INFO step 2700/3438 loss 0.1259
+2026-10-18 19:04:46,868 student INFO step 2750/3438 loss 0.1297
+2026-10-18 19:05:19,060 student INFO step 2800/3438 loss 0.1650
+2026-10-18 19:05:53,227 student INFO step 2850/3438 loss 0.1388
+2026-10-18 19:06:25,149 student INFO step 2900/3438 loss 0.1386
+2026-10-18 19:06:59,456 student INFO step 2950/3438 loss 0.1290
+2026-10-18 19:07:32,631 student INFO step 3000/3438 loss 0.1355
+2026-10-18 19:08:10,195 student INFO step 3050/3438 loss 0.1140
+2026-10-18 19:08:47,197 student INFO step 3100/3438 loss 0.1056
+2026-10-18 19:09:26,063 student INFO step 3150/3438 loss 0.1249
+2026-10-18 19:10:01,757 student INFO step 3200/3438 loss 0.1182
+2026-10-18 19:10:39,646 student INFO step 3250/3438 loss 0.1017
+2026-10-18 19:11:19,281 student INFO step 3300/3438 loss 0.1080
+2026-10-18 19:11:57,681 student INFO step 3350/3438 loss 0.1124
+2026-10-18 19:12:33,812 student INFO step 3400/3438 loss 0.1464
+2026-10-18 19:13:00,910 student INFO step 3437/3438 loss 0.1234
+2026-10-18 19:14:37,892 student INFO gemmaE2b-M-clef-s3 banking77/val evaluated
+2026-10-18 19:17:44,934 student INFO gemmaE2b-M-clef-s3 banking77/test evaluated
+2026-10-18 19:18:45,920 student INFO gemmaE2b-M-clef-s3 bitext/val evaluated
+2026-10-18 19:20:45,261 student INFO gemmaE2b-M-clef-s3 bitext/test evaluated
+2026-10-18 19:20:57,274 student INFO gemmaE2b-M-clef-s3 tw_sentiment/val evaluated
+2026-10-18 19:21:17,008 student INFO gemmaE2b-M-clef-s3 tw_sentiment/test evaluated
+2026-10-18 19:22:34,003 student INFO gemmaE2b-M-clef-s3 tw_topic/val evaluated
+2026-10-18 19:25:02,198 student INFO gemmaE2b-M-clef-s3 tw_topic/test evaluated
+2026-10-18 19:26:45,791 student INFO gemmaE2b-M-clef-s3 cfpb/val evaluated
+2026-10-18 19:30:17,631 student INFO gemmaE2b-M-clef-s3 cfpb/test evaluated
+2026-10-18 19:30:36,611 student INFO gemmaE2b-M-clef-s3 phrasebank/test evaluated
+2026-10-18 19:30:47,440 student INFO gemmaE2b-M-clef-s3 fomc/test evaluated
+2026-10-18 19:34:59,730 student INFO gemmaE2b-M-clef-s3 clinc150/test evaluated
+2026-10-18 19:34:59,745 student INFO done gemmaE2b-M-clef-s3
+2026-10-18 19:35:05,894 queue INFO GPU 0: starting qwen2b-T-clef-s3
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7335.91it/s]
+2026-10-18 19:35:18,516 student INFO qwen2b-T-clef-s3: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.9372, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.8956, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8357333333333333, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7145333333333334, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.83948, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 19:36:15,737 student INFO step 0/3438 loss 0.2572
+2026-10-18 19:36:47,846 student INFO step 50/3438 loss 0.3829
+2026-10-18 19:37:16,234 student INFO step 100/3438 loss 0.2941
+2026-10-18 19:37:43,284 student INFO step 150/3438 loss 0.2933
+2026-10-18 19:38:12,414 student INFO step 200/3438 loss 0.3313
+2026-10-18 19:38:43,083 student INFO step 250/3438 loss 0.2678
+2026-10-18 19:39:07,959 student INFO step 300/3438 loss 0.2562
+2026-10-18 19:39:33,614 student INFO step 350/3438 loss 0.2632
+2026-10-18 19:40:03,527 student INFO step 400/3438 loss 0.2322
+2026-10-18 19:40:33,730 student INFO step 450/3438 loss 0.2241
+2026-10-18 19:41:01,458 student INFO step 500/3438 loss 0.2264
+2026-10-18 19:41:30,627 student INFO step 550/3438 loss 0.2017
+2026-10-18 19:41:57,604 student INFO step 600/3438 loss 0.2139
+2026-10-18 19:42:21,738 student INFO step 650/3438 loss 0.2295
+2026-10-18 19:42:47,419 student INFO step 700/3438 loss 0.2282
+2026-10-18 19:43:11,734 student INFO step 750/3438 loss 0.1905
+2026-10-18 19:43:39,762 student INFO step 800/3438 loss 0.2013
+2026-10-18 19:44:09,195 student INFO step 850/3438 loss 0.1963
+2026-10-18 19:44:37,469 student INFO step 900/3438 loss 0.1985
+2026-10-18 19:45:04,049 student INFO step 950/3438 loss 0.1813
+2026-10-18 19:45:31,866 student INFO step 1000/3438 loss 0.1820
+2026-10-18 19:45:59,090 student INFO step 1050/3438 loss 0.1775
+2026-10-18 19:46:30,124 student INFO step 1100/3438 loss 0.1652
+2026-10-18 19:46:56,454 student INFO step 1150/3438 loss 0.1766
+2026-10-18 19:47:20,986 student INFO step 1200/3438 loss 0.1762
+2026-10-18 19:47:47,880 student INFO step 1250/3438 loss 0.1430
+2026-10-18 19:48:15,995 student INFO step 1300/3438 loss 0.1861
+2026-10-18 19:48:45,452 student INFO step 1350/3438 loss 0.1496
+2026-10-18 19:49:12,004 student INFO step 1400/3438 loss 0.1302
+2026-10-18 19:49:38,171 student INFO step 1450/3438 loss 0.1465
+2026-10-18 19:50:09,680 student INFO step 1500/3438 loss 0.1453
+2026-10-18 19:50:39,996 student INFO step 1550/3438 loss 0.1436
+2026-10-18 19:51:08,726 student INFO step 1600/3438 loss 0.1290
+2026-10-18 19:51:36,685 student INFO step 1650/3438 loss 0.1485
+2026-10-18 19:52:02,915 student INFO step 1700/3438 loss 0.1139
+2026-10-18 19:52:35,338 student INFO step 1750/3438 loss 0.1215
+2026-10-18 19:53:01,453 student INFO step 1800/3438 loss 0.1456
+2026-10-18 19:53:28,924 student INFO step 1850/3438 loss 0.1151
+2026-10-18 19:53:55,433 student INFO step 1900/3438 loss 0.1303
+2026-10-18 19:54:25,862 student INFO step 1950/3438 loss 0.1135
+2026-10-18 19:54:53,811 student INFO step 2000/3438 loss 0.1182
+2026-10-18 19:55:21,221 student INFO step 2050/3438 loss 0.1178
+2026-10-18 19:55:51,778 student INFO step 2100/3438 loss 0.1030
+2026-10-18 19:56:17,110 student INFO step 2150/3438 loss 0.1097
+2026-10-18 19:56:44,335 student INFO step 2200/3438 loss 0.1077
+2026-10-18 19:57:09,761 student INFO step 2250/3438 loss 0.1169
+2026-10-18 19:57:41,083 student INFO step 2300/3438 loss 0.1125
+2026-10-18 19:58:08,076 student INFO step 2350/3438 loss 0.1136
+2026-10-18 19:58:33,436 student INFO step 2400/3438 loss 0.0946
+2026-10-18 19:58:56,893 student INFO step 2450/3438 loss 0.1204
+2026-10-18 19:59:22,646 student INFO step 2500/3438 loss 0.1022
+2026-10-18 19:59:46,817 student INFO step 2550/3438 loss 0.0943
+2026-10-18 20:00:14,554 student INFO step 2600/3438 loss 0.1110
+2026-10-18 20:00:42,934 student INFO step 2650/3438 loss 0.0921
+2026-10-18 20:01:10,946 student INFO step 2700/3438 loss 0.0780
+2026-10-18 20:01:41,290 student INFO step 2750/3438 loss 0.0992
+2026-10-18 20:02:03,965 student INFO step 2800/3438 loss 0.1038
+2026-10-18 20:02:28,475 student INFO step 2850/3438 loss 0.1117
+2026-10-18 20:02:51,483 student INFO step 2900/3438 loss 0.1203
+2026-10-18 20:03:15,525 student INFO step 2950/3438 loss 0.0758
+2026-10-18 20:03:39,796 student INFO step 3000/3438 loss 0.1140
+2026-10-18 20:04:07,511 student INFO step 3050/3438 loss 0.0762
+2026-10-18 20:04:34,268 student INFO step 3100/3438 loss 0.0954
+2026-10-18 20:05:01,699 student INFO step 3150/3438 loss 0.0761
+2026-10-18 20:05:26,907 student INFO step 3200/3438 loss 0.0946
+2026-10-18 20:05:53,988 student INFO step 3250/3438 loss 0.0779
+2026-10-18 20:06:22,548 student INFO step 3300/3438 loss 0.0730
+2026-10-18 20:06:49,601 student INFO step 3350/3438 loss 0.0777
+2026-10-18 20:07:16,430 student INFO step 3400/3438 loss 0.0990
+2026-10-18 20:07:36,569 student INFO step 3437/3438 loss 0.0876
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 20:09:06,482 student INFO qwen2b-T-clef-s3 banking77/val evaluated
+2026-10-18 20:11:54,026 student INFO qwen2b-T-clef-s3 banking77/test evaluated
+2026-10-18 20:12:49,799 student INFO qwen2b-T-clef-s3 bitext/val evaluated
+2026-10-18 20:14:37,959 student INFO qwen2b-T-clef-s3 bitext/test evaluated
+2026-10-18 20:14:47,126 student INFO qwen2b-T-clef-s3 tw_sentiment/val evaluated
+2026-10-18 20:15:01,791 student INFO qwen2b-T-clef-s3 tw_sentiment/test evaluated
+2026-10-18 20:15:56,159 student INFO qwen2b-T-clef-s3 tw_topic/val evaluated
+2026-10-18 20:17:39,390 student INFO qwen2b-T-clef-s3 tw_topic/test evaluated
+2026-10-18 20:18:32,526 student INFO qwen2b-T-clef-s3 cfpb/val evaluated
+2026-10-18 20:20:21,075 student INFO qwen2b-T-clef-s3 cfpb/test evaluated
+2026-10-18 20:20:36,162 student INFO qwen2b-T-clef-s3 phrasebank/test evaluated
+2026-10-18 20:20:44,417 student INFO qwen2b-T-clef-s3 fomc/test evaluated
+2026-10-18 20:24:35,081 student INFO qwen2b-T-clef-s3 clinc150/test evaluated
+2026-10-18 20:24:35,095 student INFO done qwen2b-T-clef-s3
+2026-10-18 20:24:42,852 queue INFO GPU 0: starting qwen2b-T-pplx-s1
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7902.69it/s]
+2026-10-18 20:24:55,447 student INFO qwen2b-T-pplx-s1: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.7853333333333333, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.9370666666666667, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8776, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7272, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.82968, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 20:25:52,940 student INFO step 0/3438 loss 0.9045
+2026-10-18 20:26:24,165 student INFO step 50/3438 loss 0.3700
+2026-10-18 20:26:51,233 student INFO step 100/3438 loss 0.3316
+2026-10-18 20:27:19,552 student INFO step 150/3438 loss 0.3263
+2026-10-18 20:27:49,627 student INFO step 200/3438 loss 0.2621
+2026-10-18 20:28:18,277 student INFO step 250/3438 loss 0.3210
+2026-10-18 20:28:45,238 student INFO step 300/3438 loss 0.2366
+2026-10-18 20:29:16,235 student INFO step 350/3438 loss 0.2336
+2026-10-18 20:29:47,894 student INFO step 400/3438 loss 0.2365
+2026-10-18 20:30:16,398 student INFO step 450/3438 loss 0.2238
+2026-10-18 20:30:43,781 student INFO step 500/3438 loss 0.2068
+2026-10-18 20:31:10,961 student INFO step 550/3438 loss 0.2065
+2026-10-18 20:31:37,555 student INFO step 600/3438 loss 0.2028
+2026-10-18 20:32:04,661 student INFO step 650/3438 loss 0.2194
+2026-10-18 20:32:31,908 student INFO step 700/3438 loss 0.1991
+2026-10-18 20:32:58,006 student INFO step 750/3438 loss 0.2031
+2026-10-18 20:33:25,258 student INFO step 800/3438 loss 0.2045
+2026-10-18 20:33:53,283 student INFO step 850/3438 loss 0.2124
+2026-10-18 20:34:24,177 student INFO step 900/3438 loss 0.1729
+2026-10-18 20:34:53,734 student INFO step 950/3438 loss 0.1839
+2026-10-18 20:35:18,064 student INFO step 1000/3438 loss 0.1862
+2026-10-18 20:35:45,623 student INFO step 1050/3438 loss 0.1659
+2026-10-18 20:36:11,363 student INFO step 1100/3438 loss 0.1836
+2026-10-18 20:36:36,742 student INFO step 1150/3438 loss 0.1626
+2026-10-18 20:37:00,333 student INFO step 1200/3438 loss 0.1390
+2026-10-18 20:37:28,139 student INFO step 1250/3438 loss 0.1523
+2026-10-18 20:37:55,789 student INFO step 1300/3438 loss 0.1365
+2026-10-18 20:38:23,921 student INFO step 1350/3438 loss 0.1580
+2026-10-18 20:38:51,639 student INFO step 1400/3438 loss 0.1356
+2026-10-18 20:39:18,395 student INFO step 1450/3438 loss 0.1527
+2026-10-18 20:39:45,976 student INFO step 1500/3438 loss 0.1430
+2026-10-18 20:40:13,080 student INFO step 1550/3438 loss 0.1271
+2026-10-18 20:40:39,191 student INFO step 1600/3438 loss 0.1691
+2026-10-18 20:41:06,419 student INFO step 1650/3438 loss 0.1115
+2026-10-18 20:41:28,728 student INFO step 1700/3438 loss 0.1370
+2026-10-18 20:41:57,640 student INFO step 1750/3438 loss 0.1194
+2026-10-18 20:42:24,962 student INFO step 1800/3438 loss 0.1151
+2026-10-18 20:42:53,951 student INFO step 1850/3438 loss 0.1253
+2026-10-18 20:43:18,946 student INFO step 1900/3438 loss 0.1257
+2026-10-18 20:43:42,633 student INFO step 1950/3438 loss 0.1341
+2026-10-18 20:44:07,590 student INFO step 2000/3438 loss 0.1400
+2026-10-18 20:44:36,924 student INFO step 2050/3438 loss 0.0883
+2026-10-18 20:45:02,733 student INFO step 2100/3438 loss 0.0946
+2026-10-18 20:45:28,861 student INFO step 2150/3438 loss 0.1103
+2026-10-18 20:45:54,338 student INFO step 2200/3438 loss 0.0871
+2026-10-18 20:46:25,050 student INFO step 2250/3438 loss 0.1096
+2026-10-18 20:46:51,354 student INFO step 2300/3438 loss 0.1202
+2026-10-18 20:47:19,330 student INFO step 2350/3438 loss 0.0902
+2026-10-18 20:47:49,256 student INFO step 2400/3438 loss 0.0830
+2026-10-18 20:48:18,249 student INFO step 2450/3438 loss 0.1160
+2026-10-18 20:48:43,011 student INFO step 2500/3438 loss 0.1157
+2026-10-18 20:49:09,416 student INFO step 2550/3438 loss 0.0911
+2026-10-18 20:49:35,367 student INFO step 2600/3438 loss 0.1068
+2026-10-18 20:50:00,422 student INFO step 2650/3438 loss 0.1009
+2026-10-18 20:50:26,797 student INFO step 2700/3438 loss 0.0966
+2026-10-18 20:50:53,268 student INFO step 2750/3438 loss 0.0986
+2026-10-18 20:51:17,987 student INFO step 2800/3438 loss 0.1060
+2026-10-18 20:51:45,536 student INFO step 2850/3438 loss 0.1065
+2026-10-18 20:52:16,513 student INFO step 2900/3438 loss 0.1142
+2026-10-18 20:52:43,479 student INFO step 2950/3438 loss 0.1070
+2026-10-18 20:53:11,596 student INFO step 3000/3438 loss 0.0833
+2026-10-18 20:53:34,191 student INFO step 3050/3438 loss 0.1043
+2026-10-18 20:54:01,761 student INFO step 3100/3438 loss 0.1048
+2026-10-18 20:54:30,282 student INFO step 3150/3438 loss 0.0827
+2026-10-18 20:54:56,876 student INFO step 3200/3438 loss 0.0805
+2026-10-18 20:55:22,500 student INFO step 3250/3438 loss 0.0886
+2026-10-18 20:55:50,151 student INFO step 3300/3438 loss 0.0935
+2026-10-18 20:56:15,746 student INFO step 3350/3438 loss 0.1094
+2026-10-18 20:56:45,265 student INFO step 3400/3438 loss 0.0801
+2026-10-18 20:57:07,118 student INFO step 3437/3438 loss 0.0832
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 20:58:37,501 student INFO qwen2b-T-pplx-s1 banking77/val evaluated
+2026-10-18 21:01:26,932 student INFO qwen2b-T-pplx-s1 banking77/test evaluated
+2026-10-18 21:02:23,703 student INFO qwen2b-T-pplx-s1 bitext/val evaluated
+2026-10-18 21:04:13,324 student INFO qwen2b-T-pplx-s1 bitext/test evaluated
+2026-10-18 21:04:22,564 student INFO qwen2b-T-pplx-s1 tw_sentiment/val evaluated
+2026-10-18 21:04:37,388 student INFO qwen2b-T-pplx-s1 tw_sentiment/test evaluated
+2026-10-18 21:05:30,688 student INFO qwen2b-T-pplx-s1 tw_topic/val evaluated
+2026-10-18 21:07:10,252 student INFO qwen2b-T-pplx-s1 tw_topic/test evaluated
+2026-10-18 21:08:12,920 student INFO qwen2b-T-pplx-s1 cfpb/val evaluated
+2026-10-18 21:10:18,380 student INFO qwen2b-T-pplx-s1 cfpb/test evaluated
+2026-10-18 21:10:33,623 student INFO qwen2b-T-pplx-s1 phrasebank/test evaluated
+2026-10-18 21:10:41,923 student INFO qwen2b-T-pplx-s1 fomc/test evaluated
+2026-10-18 21:14:35,982 student INFO qwen2b-T-pplx-s1 clinc150/test evaluated
+2026-10-18 21:14:35,996 student INFO done qwen2b-T-pplx-s1
+2026-10-18 21:14:43,780 queue INFO GPU 0: starting qwen2b-T-pplx-s2
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7942.91it/s]
+2026-10-18 21:14:55,903 student INFO qwen2b-T-pplx-s2: 55000 training examples {'banking77_teacher_missing': 0, 'banking77_teacher_agree_gold': 0.7853333333333333, 'banking77_n': 7500, 'bitext_teacher_missing': 0, 'bitext_teacher_agree_gold': 0.9370666666666667, 'bitext_n': 7500, 'tw_sentiment_teacher_missing': 0, 'tw_sentiment_teacher_agree_gold': 0.8776, 'tw_sentiment_n': 7500, 'tw_topic_teacher_missing': 0, 'tw_topic_teacher_agree_gold': 0.7272, 'tw_topic_n': 7500, 'cfpb_teacher_missing': 0, 'cfpb_teacher_agree_gold': 0.82968, 'cfpb_n': 25000}
+[transformers] `use_cache=True` is incompatible with gradient checkpointing. Setting `use_cache=False`.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 21:15:52,825 student INFO step 0/3438 loss 0.3672
+2026-10-18 21:16:26,075 student INFO step 50/3438 loss 0.3560
+2026-10-18 21:16:55,157 student INFO step 100/3438 loss 0.3112
+2026-10-18 21:17:23,139 student INFO step 150/3438 loss 0.3289
+2026-10-18 21:17:52,099 student INFO step 200/3438 loss 0.2556
+2026-10-18 21:18:19,630 student INFO step 250/3438 loss 0.2650
+2026-10-18 21:18:49,001 student INFO step 300/3438 loss 0.2442
+2026-10-18 21:19:14,470 student INFO step 350/3438 loss 0.2468
+2026-10-18 21:19:45,122 student INFO step 400/3438 loss 0.2024
+2026-10-18 21:20:13,698 student INFO step 450/3438 loss 0.2653
+2026-10-18 21:20:39,831 student INFO step 500/3438 loss 0.2313
+2026-10-18 21:21:07,917 student INFO step 550/3438 loss 0.2109
+2026-10-18 21:21:36,230 student INFO step 600/3438 loss 0.1849
+2026-10-18 21:22:01,546 student INFO step 650/3438 loss 0.2171
+2026-10-18 21:22:26,831 student INFO step 700/3438 loss 0.1969
+2026-10-18 21:22:54,011 student INFO step 750/3438 loss 0.1750
+2026-10-18 21:23:24,452 student INFO step 800/3438 loss 0.1806
+2026-10-18 21:23:50,422 student INFO step 850/3438 loss 0.2204
+2026-10-18 21:24:17,464 student INFO step 900/3438 loss 0.1660
+2026-10-18 21:24:43,237 student INFO step 950/3438 loss 0.1841
+2026-10-18 21:25:11,653 student INFO step 1000/3438 loss 0.1845
+2026-10-18 21:25:38,567 student INFO step 1050/3438 loss 0.1589
+2026-10-18 21:26:06,597 student INFO step 1100/3438 loss 0.1658
+2026-10-18 21:26:33,102 student INFO step 1150/3438 loss 0.1648
+2026-10-18 21:27:02,112 student INFO step 1200/3438 loss 0.1690
+2026-10-18 21:27:28,605 student INFO step 1250/3438 loss 0.1418
+2026-10-18 21:27:58,286 student INFO step 1300/3438 loss 0.1711
+2026-10-18 21:28:24,290 student INFO step 1350/3438 loss 0.1602
+2026-10-18 21:28:50,369 student INFO step 1400/3438 loss 0.1441
+2026-10-18 21:29:15,839 student INFO step 1450/3438 loss 0.1587
+2026-10-18 21:29:43,375 student INFO step 1500/3438 loss 0.1237
+2026-10-18 21:30:10,382 student INFO step 1550/3438 loss 0.1514
+2026-10-18 21:30:34,576 student INFO step 1600/3438 loss 0.1242
+2026-10-18 21:31:02,195 student INFO step 1650/3438 loss 0.1483
+2026-10-18 21:31:23,930 student INFO step 1700/3438 loss 0.1435
+2026-10-18 21:31:52,552 student INFO step 1750/3438 loss 0.1163
+2026-10-18 21:32:20,281 student INFO step 1800/3438 loss 0.1288
+2026-10-18 21:32:50,179 student INFO step 1850/3438 loss 0.1133
+2026-10-18 21:33:16,287 student INFO step 1900/3438 loss 0.1155
+2026-10-18 21:33:44,351 student INFO step 1950/3438 loss 0.1449
+2026-10-18 21:34:10,701 student INFO step 2000/3438 loss 0.1245
+2026-10-18 21:34:40,906 student INFO step 2050/3438 loss 0.1214
+2026-10-18 21:35:06,572 student INFO step 2100/3438 loss 0.1132
+2026-10-18 21:35:30,590 student INFO step 2150/3438 loss 0.0992
+2026-10-18 21:35:55,937 student INFO step 2200/3438 loss 0.1231
+2026-10-18 21:36:22,021 student INFO step 2250/3438 loss 0.1115
+2026-10-18 21:36:50,134 student INFO step 2300/3438 loss 0.1033
+2026-10-18 21:37:17,650 student INFO step 2350/3438 loss 0.1065
+2026-10-18 21:37:42,812 student INFO step 2400/3438 loss 0.1149
+2026-10-18 21:38:12,552 student INFO step 2450/3438 loss 0.1000
+2026-10-18 21:38:39,293 student INFO step 2500/3438 loss 0.0948
+2026-10-18 21:39:07,577 student INFO step 2550/3438 loss 0.0972
+2026-10-18 21:39:37,779 student INFO step 2600/3438 loss 0.1244
+2026-10-18 21:40:06,940 student INFO step 2650/3438 loss 0.0899
+2026-10-18 21:40:34,605 student INFO step 2700/3438 loss 0.0914
+2026-10-18 21:40:57,431 student INFO step 2750/3438 loss 0.0845
+2026-10-18 21:41:21,898 student INFO step 2800/3438 loss 0.0724
+2026-10-18 21:41:50,035 student INFO step 2850/3438 loss 0.0996
+2026-10-18 21:42:17,988 student INFO step 2900/3438 loss 0.0887
+2026-10-18 21:42:47,689 student INFO step 2950/3438 loss 0.0853
+2026-10-18 21:43:14,033 student INFO step 3000/3438 loss 0.0799
+2026-10-18 21:43:41,426 student INFO step 3050/3438 loss 0.0891
+2026-10-18 21:44:12,788 student INFO step 3100/3438 loss 0.0889
+2026-10-18 21:44:39,854 student INFO step 3150/3438 loss 0.0765
+2026-10-18 21:45:03,325 student INFO step 3200/3438 loss 0.1023
+2026-10-18 21:45:26,059 student INFO step 3250/3438 loss 0.0890
+2026-10-18 21:45:52,894 student INFO step 3300/3438 loss 0.0870
+2026-10-18 21:46:17,770 student INFO step 3350/3438 loss 0.0894
+2026-10-18 21:46:44,339 student INFO step 3400/3438 loss 0.0839
+2026-10-18 21:47:03,638 student INFO step 3437/3438 loss 0.0817
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 21:48:33,287 student INFO qwen2b-T-pplx-s2 banking77/val evaluated
+2026-10-18 21:51:22,367 student INFO qwen2b-T-pplx-s2 banking77/test evaluated
+2026-10-18 21:52:17,744 student INFO qwen2b-T-pplx-s2 bitext/val evaluated
+2026-10-18 21:54:05,519 student INFO qwen2b-T-pplx-s2 bitext/test evaluated
+2026-10-18 21:54:14,643 student INFO qwen2b-T-pplx-s2 tw_sentiment/val evaluated
+2026-10-18 21:54:29,322 student INFO qwen2b-T-pplx-s2 tw_sentiment/test evaluated
+2026-10-18 21:55:22,060 student INFO qwen2b-T-pplx-s2 tw_topic/val evaluated
+2026-10-18 21:57:01,366 student INFO qwen2b-T-pplx-s2 tw_topic/test evaluated
+2026-10-18 21:57:59,175 student INFO qwen2b-T-pplx-s2 cfpb/val evaluated
+2026-10-18 21:59:54,703 student INFO qwen2b-T-pplx-s2 cfpb/test evaluated
+2026-10-18 22:00:09,753 student INFO qwen2b-T-pplx-s2 phrasebank/test evaluated
+2026-10-18 22:00:17,975 student INFO qwen2b-T-pplx-s2 fomc/test evaluated
+2026-10-18 22:04:09,219 student INFO qwen2b-T-pplx-s2 clinc150/test evaluated
+2026-10-18 22:04:09,233 student INFO done qwen2b-T-pplx-s2
+2026-10-18 22:04:11,084 queue INFO GPU 0: all runs finished

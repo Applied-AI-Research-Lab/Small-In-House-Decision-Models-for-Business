@@ -1,0 +1,229 @@
+{
+ "split_sizes": {
+  "banking77/train": 5000,
+  "banking77/val": 500,
+  "banking77/test": 1000,
+  "banking77/pool": 2500,
+  "bitext/train": 5000,
+  "bitext/val": 500,
+  "bitext/test": 1000,
+  "bitext/pool": 2500,
+  "tw_sentiment/train": 5000,
+  "tw_sentiment/val": 500,
+  "tw_sentiment/test": 1000,
+  "tw_sentiment/pool": 2500,
+  "tw_topic/train": 5000,
+  "tw_topic/val": 500,
+  "tw_topic/test": 1000,
+  "tw_topic/pool": 2500,
+  "cfpb/train": 5000,
+  "cfpb/val": 500,
+  "cfpb/test": 1000,
+  "cfpb/pool": 20000,
+  "phrasebank/test": 1000,
+  "fomc/test": 494,
+  "clinc150/test": 1000
+ },
+ "n_labels": {
+  "banking77": 77,
+  "bitext": 27,
+  "tw_sentiment": 3,
+  "tw_topic": 20,
+  "cfpb": 11,
+  "phrasebank": 3,
+  "fomc": 3,
+  "clinc150": 151
+ },
+ "split_overlaps_normalised": {
+  "banking77": 0,
+  "bitext": 0,
+  "tw_sentiment": 0,
+  "tw_topic": 0,
+  "cfpb": 0
+ },
+ "stratification_max_share_diff_test_vs_train": {
+  "banking77": 0.009399999999999999,
+  "bitext": 0.002400000000000003,
+  "tw_sentiment": 0.00880000000000003,
+  "tw_topic": 0.009599999999999997,
+  "cfpb": 0.0008000000000000004
+ },
+ "pool_total": 30000,
+ "train_total": 25000,
+ "test_in_domain_total": 5000,
+ "test_held_out_total": 2494,
+ "val_total": 2500,
+ "records_equal_tasks": true,
+ "cfpb_text_chars": {
+  "median": 824.0,
+  "max": 6000
+ },
+ "cfpb_window": [
+  "2023-07-01",
+  "2024-05-31"
+ ],
+ "raw_files": 707,
+ "missing_ids": 0,
+ "duplicate_ids": 0,
+ "error_rows": 0,
+ "student_readouts": 489706,
+ "student_readouts_mass_lt_0_5": 29,
+ "scorer_counts": {
+  "cached": 196000,
+  "trie": 293706
+ },
+ "api_input_tokens": {
+  "jev": 7403433,
+  "pplx_api": 3887610
+ },
+ "api_decisions": {
+  "jev": 7494,
+  "pplx_api": 7494
+ },
+ "api_usd_total": {
+  "jev": 0.31094418600000007,
+  "pplx_api": 0.0777522
+ },
+ "api_usd_per_million_decisions": {
+  "jev": 41.49241873498799,
+  "pplx_api": 10.375260208166534
+ },
+ "pplx_local_vs_api_test": [
+  7494,
+  0.9271417133706965
+ ],
+ "readout_calls_mean_in_domain_students": {
+  "banking77": 3.0,
+  "bitext": 2.0,
+  "tw_sentiment": 3.9952954545454546,
+  "tw_topic": 16.546295454545454,
+  "cfpb": 9.700204545454545
+ },
+ "models": 55,
+ "student_models": 44,
+ "base_models": 5,
+ "runs_files": 49,
+ "trained_runs": 44,
+ "steps_by_examples": [
+  [
+   25000,
+   1563
+  ],
+  [
+   55000,
+   3438
+  ]
+ ],
+ "loss_last50_range": [
+  0.060582158830948175,
+  0.16734787727735237
+ ],
+ "loss_first50_range": [
+  0.2296756272483617,
+  0.6946992291510106
+ ],
+ "train_hours_total": 26.562759531248982,
+ "train_hours_by_student": {
+  "qwen0.8b": 2.017584110837068,
+  "qwen2b": 5.922414948701237,
+  "qwen4b": 4.978530407753618,
+  "gemmaE2b": 8.121675649664573,
+  "gemmaE4b": 5.522554414292487
+ },
+ "teacher_missing_total": 0,
+ "arms_count": {
+  "G": 12,
+  "M": 16,
+  "T": 16
+ },
+ "runs_by_teacher": {
+  "gold": 12,
+  "clef": 24,
+  "pplx": 8
+ },
+ "latency_rows": 15,
+ "latency_n": [
+  200
+ ],
+ "latency_prompts_definition": "def prompts(n: int) -> list[dict]:     per = max(1, n // len(IN_DOMAIN))     return [r for t in IN_DOMAIN for r in read_jsonl(records_path(t, \"test\"))[:per]]",
+ "cpu_hour_usd": 0.4,
+ "log_spans": {
+  "full_analyze.log": [
+   "2026-10-18 22:13:30",
+   "2026-10-18 22:13:31"
+  ],
+  "full_api_resume.log": [
+   "2026-10-18 22:06:19",
+   "2026-10-18 22:06:20"
+  ],
+  "full_cpu_jev.log": [
+   "2026-10-18 09:41:46",
+   "2026-10-18 09:44:30"
+  ],
+  "full_cpu_pplx_api.log": [
+   "2026-10-18 09:41:46",
+   "2026-10-18 09:58:35"
+  ],
+  "full_finish.log": [
+   "2026-10-18 22:06:19",
+   "2026-10-18 22:13:31"
+  ],
+  "full_gpu0_clef.log": [
+   "2026-10-18 09:42:08",
+   "2026-10-18 11:57:28"
+  ],
+  "full_gpu1_base.log": [
+   "2026-10-18 09:49:47",
+   "2026-10-18 11:01:04"
+  ],
+  "full_gpu1_clef_flash.log": [
+   "2026-10-18 09:42:01",
+   "2026-10-18 09:49:46"
+  ],
+  "full_gpu1_modernbert.log": [
+   "2026-10-18 11:01:59",
+   "2026-10-18 11:05:56"
+  ],
+  "full_gpu3_pplx.log": [
+   "2026-10-18 09:42:05",
+   "2026-10-18 11:39:55"
+  ],
+  "full_latency_cpu.log": [
+   "2026-10-18 22:22:20",
+   "2026-10-19 00:04:22"
+  ],
+  "full_latency_gpu.log": [
+   "2026-10-18 22:07:42",
+   "2026-10-18 22:12:09"
+  ],
+  "full_latency_gpu_b32.log": [
+   "2026-10-18 22:14:32",
+   "2026-10-18 22:16:35"
+  ],
+  "full_queue_gpu0.log": [
+   "2026-10-18 11:57:31",
+   "2026-10-18 22:04:11"
+  ],
+  "full_queue_gpu1.log": [
+   "2026-10-18 11:06:24",
+   "2026-10-18 21:50:40"
+  ],
+  "full_queue_gpu2.log": [
+   "2026-10-18 09:41:46",
+   "2026-10-18 21:43:28"
+  ],
+  "full_queue_gpu3.log": [
+   "2026-10-18 11:40:13",
+   "2026-10-18 21:54:58"
+  ],
+  "prepare_data.log": [
+   "2026-10-18 06:19:21",
+   "2026-10-18 06:19:37"
+  ],
+  "prepare_records.log": [
+   "2026-10-18 06:19:37",
+   "2026-10-18 06:19:39"
+  ]
+ },
+ "manifest_launch": "2026-10-18 09:41:45"
+}

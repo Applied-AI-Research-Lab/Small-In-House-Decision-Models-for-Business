@@ -1,0 +1,14 @@
+{
+ "run": "gemmaE4b-G-s1",
+ "device": "cuda",
+ "banking77_n": 5000,
+ "bitext_n": 5000,
+ "tw_sentiment_n": 5000,
+ "tw_topic_n": 5000,
+ "cfpb_n": 5000,
+ "steps": 1563,
+ "train_seconds": 1692.8476563934237,
+ "loss_first50": 0.48789034329354763,
+ "loss_last50": 0.12701156190934854,
+ "n_examples": 25000
+}

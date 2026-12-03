@@ -1,0 +1,214 @@
+runners finished Sun Oct 18 10:06:19 PM EEST 2026
+2026-10-18 22:06:19,801 api INFO provider=pplx_api endpoint=https://api.perplexity.ai/v1/decisions model=pplx-decider-v1.1-27b concurrency=4
+2026-10-18 22:06:19,874 runner INFO pplx_api banking77/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/banking77/test.jsonl
+2026-10-18 22:06:19,905 runner INFO pplx_api bitext/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/bitext/test.jsonl
+2026-10-18 22:06:19,918 runner INFO pplx_api tw_sentiment/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/tw_sentiment/test.jsonl
+2026-10-18 22:06:19,939 runner INFO pplx_api tw_topic/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/tw_topic/test.jsonl
+2026-10-18 22:06:19,961 runner INFO pplx_api cfpb/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/cfpb/test.jsonl
+2026-10-18 22:06:19,970 runner INFO pplx_api phrasebank/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/phrasebank/test.jsonl
+2026-10-18 22:06:19,976 runner INFO pplx_api fomc/test: 494 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/fomc/test.jsonl
+2026-10-18 22:06:20,078 runner INFO pplx_api clinc150/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/clinc150/test.jsonl
+2026-10-18 22:06:20,186 api INFO provider=jev endpoint=https://api.typesafe.ai/v1/systemone model=jev-1.13.0 concurrency=4
+2026-10-18 22:06:20,258 runner INFO jev banking77/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/banking77/test.jsonl
+2026-10-18 22:06:20,295 runner INFO jev bitext/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/bitext/test.jsonl
+2026-10-18 22:06:20,312 runner INFO jev tw_sentiment/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/tw_sentiment/test.jsonl
+2026-10-18 22:06:20,337 runner INFO jev tw_topic/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/tw_topic/test.jsonl
+2026-10-18 22:06:20,368 runner INFO jev cfpb/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/cfpb/test.jsonl
+2026-10-18 22:06:20,381 runner INFO jev phrasebank/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/phrasebank/test.jsonl
+2026-10-18 22:06:20,389 runner INFO jev fomc/test: 494 records, 0 pending (shard 0/1) -> results/main/raw/jev/fomc/test.jsonl
+2026-10-18 22:06:20,493 runner INFO jev clinc150/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/clinc150/test.jsonl
+window   0 [banking77/test .. banking77/test] n=500 agreement 0.868
+window   1 [banking77/test .. banking77/test] n=500 agreement 0.902
+window   2 [bitext/test .. bitext/test] n=500 agreement 0.948
+window   3 [bitext/test .. bitext/test] n=500 agreement 0.948
+window   4 [tw_sentiment/test .. tw_sentiment/test] n=500 agreement 0.960
+window   5 [tw_sentiment/test .. tw_sentiment/test] n=500 agreement 0.958
+window   6 [tw_topic/test .. tw_topic/test] n=500 agreement 0.904
+window   7 [tw_topic/test .. tw_topic/test] n=500 agreement 0.858
+window   8 [cfpb/test .. cfpb/test] n=500 agreement 0.938
+window   9 [cfpb/test .. cfpb/test] n=500 agreement 0.954
+window  10 [phrasebank/test .. phrasebank/test] n=500 agreement 0.960
+window  11 [phrasebank/test .. phrasebank/test] n=500 agreement 0.960
+window  12 [fomc/test .. clinc150/test] n=500 agreement 0.948
+window  13 [clinc150/test .. clinc150/test] n=500 agreement 0.892
+window  14 [clinc150/test .. clinc150/test] n=494 agreement 0.909
+VERIFY HEALTHY overall 0.927, n=7494
+.venv-train/lib/python3.12/site-packages/fla/utils/_device.py:100: UserWarning: Triton is not supported on current platform, roll back to CPU.
+  _cpu_device_warning()
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:  29%|██▉       | 92/320 [00:00<00:00, 866.82it/s]
+Loading weights:  57%|█████▋    | 181/320 [00:00<00:00, 872.72it/s]
+Loading weights:  84%|████████▍ | 269/320 [00:00<00:00, 804.58it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 834.46it/s]
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 8163.40it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 22:06:31,214 student WARNING cached scorer unavailable (RuntimeError('0 active drivers ([]). There should only be one.')); trie only
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "bp13/latency.py", line 78, in <module>
+    main()
+  File "bp13/latency.py", line 58, in main
+    scorer(pre[:2], [len(r["options"]) for r in recs[:2]])                      # warm-up
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bp13/student.py", line 307, in scorer
+    p, d = score_options([prefixes[i] for i in small], [ks[i] for i in small], backend, cids, prune=READOUT_PRUNE)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bp13/readout.py", line 65, in score_options
+    outs = next_logprobs(batch)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "bp13/student.py", line 276, in fn
+    logits, col = logits_at(model, ids.to(device), att.to(device), lasts)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "bp13/student.py", line 102, in logits_at
+    out = model(input_ids=ids, attention_mask=att, logits_to_keep=torch.tensor(keep, device=ids.device))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 939, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1717, in forward
+    outputs: BaseModelOutputWithPast = self.model(
+                                       ^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/utils/generic.py", line 1068, in wrapper
+    output = func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/utils/output_capturing.py", line 286, in wrapper
+    outputs = func(self, *args, **kwargs)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 1292, in forward
+    hidden_states = decoder_layer(
+                    ^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/modeling_layers.py", line 109, in __call__
+    return super().__call__(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 889, in forward
+    hidden_states = self.linear_attn(
+                    ^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/integrations/accelerate.py", line 1010, in wrapped
+    output = forward_func(self, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/models/qwen3_5/modeling_qwen3_5.py", line 639, in forward
+    core_attn_out, last_recurrent_state = torch_chunk_gated_delta_rule(
+                                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1778, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/nn/modules/module.py", line 1789, in _call_impl
+    return forward_call(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/kernels/layer/layer.py", line 616, in forward
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/transformers/integrations/hub_kernels.py", line 885, in wrapped
+    return implementation(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/ops/backends/__init__.py", line 214, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 567, in chunk_gated_delta_rule
+    o, final_state = ChunkGatedDeltaRuleFunction.apply(
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/autograd/function.py", line 625, in apply
+    return super().apply(*args, **kwargs)  # type: ignore[misc]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/utils/_decorators.py", line 152, in wrapper
+    return fn(*processed_args, **processed_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/amp/autocast_mode.py", line 481, in decorate_fwd
+    return fwd(*args, **kwargs)  # pyrefly: ignore [not-callable]
+           ^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/ops/gated_delta_rule/chunk.py", line 282, in forward
+    q, q_rstd = l2norm_fwd(q)
+                ^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/torch/_dynamo/eval_frame.py", line 1446, in _fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/ops/backends/__init__.py", line 214, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/modules/l2norm.py", line 178, in l2norm_fwd
+    l2norm_fwd_kernel[grid](
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/jit.py", line 370, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/fla/ops/utils/cache.py", line 378, in run
+    return super().run(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/autotuner.py", line 238, in run
+    used_cached_result = self.check_disk_cache(key, pruned_configs, benchmark)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/autotuner.py", line 185, in check_disk_cache
+    make_backend(driver.active.get_current_target()).hash(),
+                 ^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/driver.py", line 39, in active
+    self._active = self.default
+                   ^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/driver.py", line 33, in default
+    self._default = _create_driver()
+                    ^^^^^^^^^^^^^^^^
+  File ".venv-train/lib/python3.12/site-packages/triton/runtime/driver.py", line 20, in _create_driver
+    raise RuntimeError(f"{len(active_drivers)} active drivers ({active_drivers}). There should only be one.")
+RuntimeError: 0 active drivers ([]). There should only be one.
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 22:07:42,922 latency INFO qwen0.8b cuda batch 1: 349.8 ms/decision
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 7615.92it/s]
+2026-10-18 22:08:50,261 latency INFO qwen2b cuda batch 1: 313.1 ms/decision
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 552.83it/s]
+
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 426/426 [00:00<00:00, 7164.29it/s]
+2026-10-18 22:10:30,185 latency INFO qwen4b cuda batch 1: 470.0 ms/decision
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  46%|████▋     | 906/1951 [00:00<00:00, 9049.37it/s]
+Loading weights:  93%|█████████▎| 1811/1951 [00:00<00:00, 8892.85it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 8867.90it/s]
+2026-10-18 22:11:14,029 latency INFO gemmaE2b cuda batch 1: 181.3 ms/decision
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  39%|███▊      | 804/2076 [00:00<00:00, 8011.47it/s]
+Loading weights:  80%|████████  | 1670/2076 [00:00<00:00, 8390.71it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 8594.94it/s]
+2026-10-18 22:12:09,797 latency INFO gemmaE4b cuda batch 1: 233.2 ms/decision
+latency finished Sun Oct 18 10:12:11 PM EEST 2026
+2026-10-18 22:13:30,674 analyze INFO tables written to results/main/tables
+2026-10-18 22:13:31,504 analyze INFO figures written to results/main/figures
+FINISH-DONE Sun Oct 18 10:13:32 PM EEST 2026

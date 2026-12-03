@@ -1,0 +1,16 @@
+{
+ "labels": [
+  "dovish",
+  "hawkish",
+  "neutral"
+ ],
+ "criteria": {
+  "dovish": "Dovish: favours easier monetary policy.",
+  "hawkish": "Hawkish: favours tighter monetary policy.",
+  "neutral": "Neutral: neither dovish nor hawkish."
+ },
+ "instructions": "What monetary-policy stance does this sentence express?",
+ "prefix": "Sentence from a Federal Reserve (FOMC) communication: ",
+ "in_domain": false,
+ "source": "fomc"
+}

@@ -1,0 +1,70 @@
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 7040.65it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-18 11:01:59,129 modernbert INFO banking77: trained 471 steps on 5000 items (47 s)
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 6292.97it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-18 11:02:39,272 modernbert INFO bitext: trained 471 steps on 5000 items (37 s)
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 6494.48it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-18 11:03:19,404 modernbert INFO tw_sentiment: trained 471 steps on 5000 items (38 s)
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 5825.61it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-18 11:04:07,090 modernbert INFO tw_topic: trained 471 steps on 5000 items (45 s)
+
+Loading weights:   0%|          | 0/172 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 172/172 [00:00<00:00, 6042.50it/s]
+[transformers] [1mModernBertForSequenceClassification LOAD REPORT[0m from: answerdotai/ModernBERT-large
+Key               | Status     | 
+------------------+------------+-
+decoder.bias      | UNEXPECTED | 
+classifier.weight | MISSING    | 
+classifier.bias   | MISSING    | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+- MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+2026-10-18 11:05:56,226 modernbert INFO cfpb: trained 471 steps on 5000 items (104 s)

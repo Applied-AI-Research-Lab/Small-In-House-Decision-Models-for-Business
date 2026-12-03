@@ -1,0 +1,10 @@
+{"student": "qwen0.8b", "device": "cuda", "threads": null, "batch": 1, "n": 200, "ms_per_decision": 349.80866353493184, "usd_per_million": 242.92268301036933}
+{"student": "qwen2b", "device": "cuda", "threads": null, "batch": 1, "n": 200, "ms_per_decision": 313.0897228512913, "usd_per_million": 217.42341864673006}
+{"student": "qwen4b", "device": "cuda", "threads": null, "batch": 1, "n": 200, "ms_per_decision": 470.0052926223725, "usd_per_million": 326.392564321092}
+{"student": "gemmaE2b", "device": "cuda", "threads": null, "batch": 1, "n": 200, "ms_per_decision": 181.26594970468432, "usd_per_million": 125.87913173936413}
+{"student": "gemmaE4b", "device": "cuda", "threads": null, "batch": 1, "n": 200, "ms_per_decision": 233.18526363465935, "usd_per_million": 161.93421085740235}
+{"student": "qwen0.8b", "device": "cuda", "threads": null, "batch": 32, "n": 200, "ms_per_decision": 100.2204617112875, "usd_per_million": 69.59754285506075}
+{"student": "qwen2b", "device": "cuda", "threads": null, "batch": 32, "n": 200, "ms_per_decision": 88.39975342154503, "usd_per_million": 61.388717653850726}
+{"student": "qwen4b", "device": "cuda", "threads": null, "batch": 32, "n": 200, "ms_per_decision": 191.00358847063035, "usd_per_million": 132.64138088238218}
+{"student": "gemmaE2b", "device": "cuda", "threads": null, "batch": 32, "n": 200, "ms_per_decision": 76.36134693864733, "usd_per_million": 53.02871315183842}
+{"student": "gemmaE4b", "device": "cuda", "threads": null, "batch": 32, "n": 200, "ms_per_decision": 118.88295237440616, "usd_per_million": 82.55760581555982}

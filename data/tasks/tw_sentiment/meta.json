@@ -1,0 +1,16 @@
+{
+ "labels": [
+  "bearish",
+  "bullish",
+  "neutral"
+ ],
+ "criteria": {
+  "bearish": "Bearish: negative for the market or the stock.",
+  "bullish": "Bullish: positive for the market or the stock.",
+  "neutral": "Neutral: neither clearly positive nor negative."
+ },
+ "instructions": "What is the market sentiment of this financial news tweet?",
+ "prefix": "Financial news tweet: ",
+ "in_domain": true,
+ "source": "tw_sentiment"
+}

@@ -1,0 +1,111 @@
+
+Fetching 25 files:   0%|          | 0/25 [00:00<?, ?it/s]
+Fetching 25 files: 100%|██████████| 25/25 [00:00<00:00, 1668.64it/s]
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+Loading weights:   0%|          | 0/1184 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/1184 [00:00<08:41,  2.27it/s]
+Loading weights:   0%|          | 2/1184 [00:00<09:56,  1.98it/s]
+Loading weights:   1%|          | 14/1184 [00:01<01:04, 18.01it/s]
+Loading weights:   2%|▏         | 27/1184 [00:01<00:37, 30.88it/s]
+Loading weights:   4%|▎         | 42/1184 [00:01<00:23, 47.97it/s]
+Loading weights:   4%|▍         | 50/1184 [00:01<00:24, 46.04it/s]
+Loading weights:   5%|▌         | 63/1184 [00:01<00:18, 60.57it/s]
+Loading weights:   6%|▋         | 74/1184 [00:01<00:19, 56.50it/s]
+Loading weights:   8%|▊         | 90/1184 [00:02<00:14, 73.11it/s]
+Loading weights:   8%|▊         | 100/1184 [00:02<00:15, 69.94it/s]
+Loading weights:  10%|▉         | 118/1184 [00:02<00:11, 91.99it/s]
+Loading weights:  11%|█         | 129/1184 [00:02<00:12, 84.25it/s]
+Loading weights:  12%|█▏        | 139/1184 [00:02<00:12, 82.18it/s]
+Loading weights:  13%|█▎        | 149/1184 [00:02<00:14, 73.47it/s]
+Loading weights:  13%|█▎        | 158/1184 [00:02<00:14, 71.43it/s]
+Loading weights:  15%|█▍        | 172/1184 [00:03<00:13, 75.89it/s]
+Loading weights:  15%|█▌        | 180/1184 [00:03<00:16, 61.87it/s]
+Loading weights:  17%|█▋        | 196/1184 [00:03<00:15, 63.47it/s]
+Loading weights:  19%|█▊        | 221/1184 [00:03<00:12, 79.83it/s]
+Loading weights:  20%|█▉        | 235/1184 [00:03<00:12, 78.75it/s]
+Loading weights:  21%|██        | 251/1184 [00:04<00:10, 90.82it/s]
+Loading weights:  22%|██▏       | 261/1184 [00:04<00:11, 81.17it/s]
+Loading weights:  23%|██▎       | 277/1184 [00:04<00:09, 95.92it/s]
+Loading weights:  24%|██▍       | 288/1184 [00:04<00:12, 70.05it/s]
+Loading weights:  26%|██▌       | 307/1184 [00:04<00:10, 86.48it/s]
+Loading weights:  27%|██▋       | 318/1184 [00:04<00:10, 81.15it/s]
+Loading weights:  28%|██▊       | 331/1184 [00:05<00:09, 86.87it/s]
+Loading weights:  29%|██▉       | 341/1184 [00:05<00:12, 67.68it/s]
+Loading weights:  30%|███       | 359/1184 [00:05<00:11, 73.79it/s]
+Loading weights:  31%|███       | 368/1184 [00:05<00:11, 74.06it/s]
+Loading weights:  32%|███▏      | 376/1184 [00:05<00:12, 66.11it/s]
+Loading weights:  33%|███▎      | 392/1184 [00:06<00:11, 67.46it/s]
+Loading weights:  35%|███▍      | 410/1184 [00:06<00:09, 85.81it/s]
+Loading weights:  35%|███▌      | 420/1184 [00:06<00:10, 73.94it/s]
+Loading weights:  37%|███▋      | 434/1184 [00:06<00:09, 78.27it/s]
+Loading weights:  38%|███▊      | 449/1184 [00:06<00:08, 85.70it/s]
+Loading weights:  39%|███▉      | 460/1184 [00:06<00:08, 85.28it/s]
+Loading weights:  40%|███▉      | 470/1184 [00:06<00:08, 81.03it/s]
+Loading weights:  41%|████      | 487/1184 [00:07<00:08, 86.74it/s]
+Loading weights:  42%|████▏     | 501/1184 [00:07<00:08, 81.52it/s]
+Loading weights:  43%|████▎     | 513/1184 [00:07<00:09, 72.22it/s]
+Loading weights:  45%|████▌     | 538/1184 [00:07<00:06, 102.94it/s]
+Loading weights:  46%|████▋     | 550/1184 [00:07<00:06, 101.21it/s]
+Loading weights:  47%|████▋     | 562/1184 [00:07<00:06, 94.13it/s] 
+Loading weights:  48%|████▊     | 573/1184 [00:08<00:07, 79.26it/s]
+Loading weights:  50%|█████     | 593/1184 [00:08<00:06, 85.14it/s]
+Loading weights:  51%|█████     | 603/1184 [00:08<00:07, 79.39it/s]
+Loading weights:  53%|█████▎    | 622/1184 [00:08<00:06, 90.78it/s]
+Loading weights:  53%|█████▎    | 632/1184 [00:08<00:06, 85.49it/s]
+Loading weights:  55%|█████▍    | 649/1184 [00:08<00:05, 91.92it/s]
+Loading weights:  56%|█████▌    | 664/1184 [00:09<00:05, 98.88it/s]
+Loading weights:  57%|█████▋    | 675/1184 [00:09<00:05, 86.90it/s]
+Loading weights:  58%|█████▊    | 684/1184 [00:09<00:05, 84.43it/s]
+Loading weights:  59%|█████▉    | 697/1184 [00:09<00:05, 81.31it/s]
+Loading weights:  60%|██████    | 711/1184 [00:09<00:05, 82.51it/s]
+Loading weights:  62%|██████▏   | 731/1184 [00:09<00:04, 101.81it/s]
+Loading weights:  63%|██████▎   | 742/1184 [00:10<00:05, 87.41it/s] 
+Loading weights:  64%|██████▎   | 752/1184 [00:10<00:05, 82.11it/s]
+Loading weights:  65%|██████▍   | 769/1184 [00:10<00:04, 96.36it/s]
+Loading weights:  66%|██████▌   | 780/1184 [00:10<00:04, 86.23it/s]
+Loading weights:  67%|██████▋   | 790/1184 [00:10<00:04, 85.64it/s]
+Loading weights:  68%|██████▊   | 803/1184 [00:10<00:04, 83.55it/s]
+Loading weights:  69%|██████▉   | 818/1184 [00:10<00:04, 90.20it/s]
+Loading weights:  71%|███████   | 835/1184 [00:11<00:03, 96.66it/s]
+Loading weights:  71%|███████▏  | 845/1184 [00:11<00:03, 89.14it/s]
+Loading weights:  78%|███████▊  | 925/1184 [00:11<00:01, 250.11it/s]
+Loading weights:  89%|████████▊ | 1048/1184 [00:11<00:00, 486.90it/s]
+Loading weights:  99%|█████████▉| 1175/1184 [00:11<00:00, 679.61it/s]
+Loading weights: 100%|██████████| 1184/1184 [00:11<00:00, 102.89it/s]
+2026-10-18 09:42:08,047 runner INFO clef banking77/train: 5000 records, 5000 pending (shard 0/1) -> results/main/raw/clef/banking77/train.jsonl
+2026-10-18 10:06:20,132 clef INFO done results/main/raw/clef/banking77/train.jsonl
+2026-10-18 10:06:20,210 runner INFO clef banking77/pool: 2500 records, 2500 pending (shard 0/1) -> results/main/raw/clef/banking77/pool.jsonl
+2026-10-18 10:18:23,403 clef INFO done results/main/raw/clef/banking77/pool.jsonl
+2026-10-18 10:18:23,441 runner INFO clef banking77/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/banking77/test.jsonl
+2026-10-18 10:23:12,455 clef INFO done results/main/raw/clef/banking77/test.jsonl
+2026-10-18 10:23:12,523 runner INFO clef bitext/train: 5000 records, 5000 pending (shard 0/1) -> results/main/raw/clef/bitext/train.jsonl
+2026-10-18 10:31:21,654 clef INFO done results/main/raw/clef/bitext/train.jsonl
+2026-10-18 10:31:21,691 runner INFO clef bitext/pool: 2500 records, 2500 pending (shard 0/1) -> results/main/raw/clef/bitext/pool.jsonl
+2026-10-18 10:35:26,039 clef INFO done results/main/raw/clef/bitext/pool.jsonl
+2026-10-18 10:35:26,058 runner INFO clef bitext/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/bitext/test.jsonl
+2026-10-18 10:37:03,727 clef INFO done results/main/raw/clef/bitext/test.jsonl
+2026-10-18 10:37:03,760 runner INFO clef tw_sentiment/train: 5000 records, 5000 pending (shard 0/1) -> results/main/raw/clef/tw_sentiment/train.jsonl
+2026-10-18 10:40:09,546 clef INFO done results/main/raw/clef/tw_sentiment/train.jsonl
+2026-10-18 10:40:09,564 runner INFO clef tw_sentiment/pool: 2500 records, 2500 pending (shard 0/1) -> results/main/raw/clef/tw_sentiment/pool.jsonl
+2026-10-18 10:41:39,419 clef INFO done results/main/raw/clef/tw_sentiment/pool.jsonl
+2026-10-18 10:41:39,426 runner INFO clef tw_sentiment/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/tw_sentiment/test.jsonl
+2026-10-18 10:42:15,258 clef INFO done results/main/raw/clef/tw_sentiment/test.jsonl
+2026-10-18 10:42:15,323 runner INFO clef tw_topic/train: 5000 records, 5000 pending (shard 0/1) -> results/main/raw/clef/tw_topic/train.jsonl
+2026-10-18 10:49:45,826 clef INFO done results/main/raw/clef/tw_topic/train.jsonl
+2026-10-18 10:49:45,859 runner INFO clef tw_topic/pool: 2500 records, 2500 pending (shard 0/1) -> results/main/raw/clef/tw_topic/pool.jsonl
+2026-10-18 10:53:26,897 clef INFO done results/main/raw/clef/tw_topic/pool.jsonl
+2026-10-18 10:53:26,914 runner INFO clef tw_topic/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/tw_topic/test.jsonl
+2026-10-18 10:54:55,598 clef INFO done results/main/raw/clef/tw_topic/test.jsonl
+2026-10-18 10:54:55,672 runner INFO clef cfpb/train: 5000 records, 5000 pending (shard 0/1) -> results/main/raw/clef/cfpb/train.jsonl
+2026-10-18 11:05:49,209 clef INFO done results/main/raw/clef/cfpb/train.jsonl
+2026-10-18 11:05:49,530 runner INFO clef cfpb/pool: 20000 records, 20000 pending (shard 0/1) -> results/main/raw/clef/cfpb/pool.jsonl
+2026-10-18 11:46:06,109 clef INFO done results/main/raw/clef/cfpb/pool.jsonl
+2026-10-18 11:46:06,131 runner INFO clef cfpb/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/cfpb/test.jsonl
+2026-10-18 11:48:08,189 clef INFO done results/main/raw/clef/cfpb/test.jsonl
+2026-10-18 11:48:08,196 runner INFO clef phrasebank/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/phrasebank/test.jsonl
+2026-10-18 11:48:43,922 clef INFO done results/main/raw/clef/phrasebank/test.jsonl
+2026-10-18 11:48:43,927 runner INFO clef fomc/test: 494 records, 494 pending (shard 0/1) -> results/main/raw/clef/fomc/test.jsonl
+2026-10-18 11:49:03,748 clef INFO done results/main/raw/clef/fomc/test.jsonl
+2026-10-18 11:49:03,801 runner INFO clef clinc150/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/clef/clinc150/test.jsonl
+2026-10-18 11:57:28,005 clef INFO done results/main/raw/clef/clinc150/test.jsonl

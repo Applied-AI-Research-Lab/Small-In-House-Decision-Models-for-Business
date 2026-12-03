@@ -1,0 +1,73 @@
+[
+ {
+  "task": "banking77",
+  "train": 5000,
+  "val": 500,
+  "test": 1000,
+  "pool": 2500,
+  "n_labels": 77,
+  "source": "banking77",
+  "sha256_test": "8292379f9ca8606d178d2a9214e7c6d97106cd60c8a1d4e3da29b6c46bb2ebf2"
+ },
+ {
+  "task": "bitext",
+  "train": 5000,
+  "val": 500,
+  "test": 1000,
+  "pool": 2500,
+  "n_labels": 27,
+  "source": "bitext",
+  "sha256_test": "57d967823f4467c25a03259630ecffbca1e3bf81aa18159c0203ab8195575902"
+ },
+ {
+  "task": "tw_sentiment",
+  "train": 5000,
+  "val": 500,
+  "test": 1000,
+  "pool": 2500,
+  "n_labels": 3,
+  "source": "tw_sentiment",
+  "sha256_test": "90ef747f05d2cbf18ad64ea7c450b11ac0e0313a218a91489f30a1c81fb284e0"
+ },
+ {
+  "task": "tw_topic",
+  "train": 5000,
+  "val": 500,
+  "test": 1000,
+  "pool": 2500,
+  "n_labels": 20,
+  "source": "tw_topic",
+  "sha256_test": "bac4cf7c3efe3ff010839a5785e03f71abb6b00ccf5f5be8971315c07999b9b5"
+ },
+ {
+  "task": "cfpb",
+  "train": 5000,
+  "val": 500,
+  "test": 1000,
+  "pool": 20000,
+  "n_labels": 11,
+  "source": "cfpb",
+  "sha256_test": "027463b1db159b64226f34bea5428f130683fe08095a6e5c82b171a0b5144bfd"
+ },
+ {
+  "task": "phrasebank",
+  "test": 1000,
+  "n_labels": 3,
+  "source": "phrasebank",
+  "sha256_test": "c333865e73605150465f7d309351a8b35a1106ae16a53cbf2a956c588bc618b6"
+ },
+ {
+  "task": "fomc",
+  "test": 494,
+  "n_labels": 3,
+  "source": "fomc",
+  "sha256_test": "0919707f489a58de7466150a87d607f421d42197c30f235261994424ce825ccc"
+ },
+ {
+  "task": "clinc150",
+  "test": 1000,
+  "n_labels": 151,
+  "source": "clinc150",
+  "sha256_test": "48130e0c9aaf071f9bfbcf6c6663a16d2c598790a7773f5068b6deee3215946a"
+ }
+]

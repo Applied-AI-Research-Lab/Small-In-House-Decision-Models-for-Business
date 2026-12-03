@@ -1,0 +1,16 @@
+window   0 [banking77/test .. banking77/test] n=500 agreement 0.868
+window   1 [banking77/test .. banking77/test] n=500 agreement 0.902
+window   2 [bitext/test .. bitext/test] n=500 agreement 0.948
+window   3 [bitext/test .. bitext/test] n=500 agreement 0.948
+window   4 [tw_sentiment/test .. tw_sentiment/test] n=500 agreement 0.960
+window   5 [tw_sentiment/test .. tw_sentiment/test] n=500 agreement 0.958
+window   6 [tw_topic/test .. tw_topic/test] n=500 agreement 0.904
+window   7 [tw_topic/test .. tw_topic/test] n=500 agreement 0.858
+window   8 [cfpb/test .. cfpb/test] n=500 agreement 0.938
+window   9 [cfpb/test .. cfpb/test] n=500 agreement 0.954
+window  10 [phrasebank/test .. phrasebank/test] n=500 agreement 0.960
+window  11 [phrasebank/test .. phrasebank/test] n=500 agreement 0.960
+window  12 [fomc/test .. clinc150/test] n=500 agreement 0.948
+window  13 [clinc150/test .. clinc150/test] n=500 agreement 0.892
+window  14 [clinc150/test .. clinc150/test] n=494 agreement 0.909
+VERIFY HEALTHY overall 0.927, n=7494

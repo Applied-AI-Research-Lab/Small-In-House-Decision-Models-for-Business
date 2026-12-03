@@ -1,0 +1,5 @@
+{"student": "qwen0.8b", "device": "cpu", "threads": 36, "batch": 1, "n": 200, "ms_per_decision": 4390.800281553529, "usd_per_million": 487.86669795039217}
+{"student": "qwen2b", "device": "cpu", "threads": 36, "batch": 1, "n": 200, "ms_per_decision": 5723.474258002825, "usd_per_million": 635.9415842225361}
+{"student": "qwen4b", "device": "cpu", "threads": 36, "batch": 1, "n": 200, "ms_per_decision": 14534.543308601715, "usd_per_million": 1614.9492565113017}
+{"student": "gemmaE2b", "device": "cpu", "threads": 36, "batch": 1, "n": 200, "ms_per_decision": 3134.9539148714393, "usd_per_million": 348.32821276349324}
+{"student": "gemmaE4b", "device": "cpu", "threads": 36, "batch": 1, "n": 200, "ms_per_decision": 6757.017273930833, "usd_per_million": 750.7796971034259}

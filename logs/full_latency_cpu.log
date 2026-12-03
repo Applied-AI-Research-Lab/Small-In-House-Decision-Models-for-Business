@@ -1,0 +1,45 @@
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:  18%|█▊        | 59/320 [00:00<00:00, 589.85it/s]
+Loading weights:  38%|███▊      | 120/320 [00:00<00:00, 592.85it/s]
+Loading weights:  62%|██████▏   | 198/320 [00:00<00:00, 665.77it/s]
+Loading weights:  87%|████████▋ | 277/320 [00:00<00:00, 689.71it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 697.26it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `fused_recurrent_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
+2026-10-18 22:22:20,154 latency INFO qwen0.8b cpu batch 1: 4390.8 ms/decision
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/320 [00:00<00:34,  9.30it/s]
+Loading weights:  62%|██████▏   | 199/320 [00:00<00:00, 1110.56it/s]
+Loading weights:  98%|█████████▊| 312/320 [00:00<00:00, 997.91it/s] 
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 941.80it/s]
+2026-10-18 22:41:39,719 latency INFO qwen2b cpu batch 1: 5723.5 ms/decision
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 668.41it/s]
+
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/426 [00:00<00:46,  9.04it/s]
+Loading weights:  27%|██▋       | 114/426 [00:00<00:00, 611.79it/s]
+Loading weights:  41%|████▏     | 176/426 [00:00<00:00, 607.02it/s]
+Loading weights:  56%|█████▌    | 237/426 [00:00<00:00, 602.76it/s]
+Loading weights:  70%|██████▉   | 298/426 [00:00<00:00, 550.02it/s]
+Loading weights:  83%|████████▎ | 354/426 [00:00<00:00, 539.40it/s]
+Loading weights:  96%|█████████▌| 409/426 [00:00<00:00, 538.10it/s]
+Loading weights: 100%|██████████| 426/426 [00:00<00:00, 531.29it/s]
+2026-10-18 23:30:40,628 latency INFO qwen4b cpu batch 1: 14534.5 ms/decision
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  29%|██▉       | 561/1951 [00:00<00:00, 5487.47it/s]
+Loading weights:  57%|█████▋    | 1110/1951 [00:02<00:01, 429.78it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:02<00:00, 869.99it/s]
+2026-10-18 23:41:22,034 latency INFO gemmaE2b cpu batch 1: 3135.0 ms/decision
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  35%|███▍      | 718/2076 [00:00<00:00, 7179.54it/s]
+Loading weights:  69%|██████▉   | 1436/2076 [00:03<00:01, 360.25it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:03<00:00, 592.11it/s]
+2026-10-19 00:04:22,585 latency INFO gemmaE4b cpu batch 1: 6757.0 ms/decision

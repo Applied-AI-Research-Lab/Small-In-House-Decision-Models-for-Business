@@ -1,0 +1,4 @@
+{
+ "run": "gemmaE2b-base",
+ "device": "cuda"
+}

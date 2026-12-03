@@ -1,0 +1,17 @@
+2026-10-18 09:41:46,896 api INFO provider=jev endpoint=https://api.typesafe.ai/v1/systemone model=jev-1.13.0 concurrency=12
+2026-10-18 09:41:46,946 runner INFO jev banking77/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/banking77/test.jsonl
+2026-10-18 09:42:09,612 api INFO done results/main/raw/jev/banking77/test.jsonl (0 errors)
+2026-10-18 09:42:09,641 runner INFO jev bitext/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/bitext/test.jsonl
+2026-10-18 09:42:31,840 api INFO done results/main/raw/jev/bitext/test.jsonl (0 errors)
+2026-10-18 09:42:31,855 runner INFO jev tw_sentiment/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/tw_sentiment/test.jsonl
+2026-10-18 09:42:53,061 api INFO done results/main/raw/jev/tw_sentiment/test.jsonl (0 errors)
+2026-10-18 09:42:53,084 runner INFO jev tw_topic/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/tw_topic/test.jsonl
+2026-10-18 09:43:14,032 api INFO done results/main/raw/jev/tw_topic/test.jsonl (0 errors)
+2026-10-18 09:43:14,058 runner INFO jev cfpb/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/cfpb/test.jsonl
+2026-10-18 09:43:35,685 api INFO done results/main/raw/jev/cfpb/test.jsonl (0 errors)
+2026-10-18 09:43:35,699 runner INFO jev phrasebank/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/phrasebank/test.jsonl
+2026-10-18 09:43:56,797 api INFO done results/main/raw/jev/phrasebank/test.jsonl (0 errors)
+2026-10-18 09:43:56,807 runner INFO jev fomc/test: 494 records, 494 pending (shard 0/1) -> results/main/raw/jev/fomc/test.jsonl
+2026-10-18 09:44:07,300 api INFO done results/main/raw/jev/fomc/test.jsonl (0 errors)
+2026-10-18 09:44:07,372 runner INFO jev clinc150/test: 1000 records, 1000 pending (shard 0/1) -> results/main/raw/jev/clinc150/test.jsonl
+2026-10-18 09:44:30,906 api INFO done results/main/raw/jev/clinc150/test.jsonl (0 errors)

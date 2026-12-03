@@ -1,0 +1,4 @@
+{
+ "run": "qwen2b-base",
+ "device": "cuda"
+}

@@ -1,0 +1,15 @@
+loaded 707 prediction files, 644,676 predictions, 0 error rows (13 s)
+[OK  ] results (accuracy, macro-F1, ECE): 437 rows (unmatched 0), 4 cols, max |diff| 0.00e+00, bad cells 0
+[OK  ] results (temperature, own golden-section fit; tol 1e-4): 437 rows (unmatched 0), 2 cols, max |diff| 1.44e-06, bad cells 0
+temperatures.json: 55 models, max |T diff| 1.4e-06
+[OK  ] configs: 38 rows (unmatched 0), 5 cols, max |diff| 9.15e-08, bad cells 0
+[OK  ] arms (bootstrap seed 0): 42 rows (unmatched 0), 4 cols, max |diff| 0.00e+00, bad cells 0
+arms done (20 s)
+[OK  ] family (90% bootstrap, TOST 2 pp): 12 rows (unmatched 0), 6 cols, max |diff| 0.00e+00, bad cells 0
+[OK  ] vs_reference: 150 rows (unmatched 0), 6 cols, max |diff| 0.00e+00, bad cells 0
+vs_reference done (31 s)
+[OK  ] overlap (Jaccard, permutation null, Holm): 278 rows (unmatched 0), 7 cols, max |diff| 0.00e+00, bad cells 0
+[OK  ] teachers: 20 rows (unmatched 0), 2 cols, max |diff| 0.00e+00, bad cells 0
+[OK  ] latency: 15 rows; $ per million = seconds x hourly price (GPU 2.50, CPU 0.40)
+[OK  ] latency (rows = table): 15 rows (unmatched 0), 4 cols, max |diff| 0.00e+00, bad cells 0
+done (35 s)

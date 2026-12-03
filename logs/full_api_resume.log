@@ -1,0 +1,18 @@
+2026-10-18 22:06:19,801 api INFO provider=pplx_api endpoint=https://api.perplexity.ai/v1/decisions model=pplx-decider-v1.1-27b concurrency=4
+2026-10-18 22:06:19,874 runner INFO pplx_api banking77/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/banking77/test.jsonl
+2026-10-18 22:06:19,905 runner INFO pplx_api bitext/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/bitext/test.jsonl
+2026-10-18 22:06:19,918 runner INFO pplx_api tw_sentiment/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/tw_sentiment/test.jsonl
+2026-10-18 22:06:19,939 runner INFO pplx_api tw_topic/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/tw_topic/test.jsonl
+2026-10-18 22:06:19,961 runner INFO pplx_api cfpb/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/cfpb/test.jsonl
+2026-10-18 22:06:19,970 runner INFO pplx_api phrasebank/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/phrasebank/test.jsonl
+2026-10-18 22:06:19,976 runner INFO pplx_api fomc/test: 494 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/fomc/test.jsonl
+2026-10-18 22:06:20,078 runner INFO pplx_api clinc150/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/pplx_api/clinc150/test.jsonl
+2026-10-18 22:06:20,186 api INFO provider=jev endpoint=https://api.typesafe.ai/v1/systemone model=jev-1.13.0 concurrency=4
+2026-10-18 22:06:20,258 runner INFO jev banking77/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/banking77/test.jsonl
+2026-10-18 22:06:20,295 runner INFO jev bitext/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/bitext/test.jsonl
+2026-10-18 22:06:20,312 runner INFO jev tw_sentiment/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/tw_sentiment/test.jsonl
+2026-10-18 22:06:20,337 runner INFO jev tw_topic/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/tw_topic/test.jsonl
+2026-10-18 22:06:20,368 runner INFO jev cfpb/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/cfpb/test.jsonl
+2026-10-18 22:06:20,381 runner INFO jev phrasebank/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/phrasebank/test.jsonl
+2026-10-18 22:06:20,389 runner INFO jev fomc/test: 494 records, 0 pending (shard 0/1) -> results/main/raw/jev/fomc/test.jsonl
+2026-10-18 22:06:20,493 runner INFO jev clinc150/test: 1000 records, 0 pending (shard 0/1) -> results/main/raw/jev/clinc150/test.jsonl

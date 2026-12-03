@@ -1,0 +1,8 @@
+2026-10-18 06:19:21,014 data INFO banking77: {'train': 5000, 'val': 500, 'test': 1000, 'pool': 2500}, 77 labels
+2026-10-18 06:19:22,283 data INFO bitext: {'train': 5000, 'val': 500, 'test': 1000, 'pool': 2500}, 27 labels
+2026-10-18 06:19:23,213 data INFO tw_sentiment: {'train': 5000, 'val': 500, 'test': 1000, 'pool': 2500}, 3 labels
+2026-10-18 06:19:24,352 data INFO tw_topic: {'train': 5000, 'val': 500, 'test': 1000, 'pool': 2500}, 20 labels
+2026-10-18 06:19:32,798 data INFO cfpb: {'train': 5000, 'val': 500, 'test': 1000, 'pool': 20000}, 11 labels
+2026-10-18 06:19:33,316 data INFO phrasebank: {'test': 1000}, 3 labels
+2026-10-18 06:19:33,657 data INFO fomc: {'test': 494}, 3 labels
+2026-10-18 06:19:37,237 data INFO clinc150: {'test': 1000}, 151 labels

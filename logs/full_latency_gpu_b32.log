@@ -1,0 +1,30 @@
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 6377.32it/s]
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[transformers] `causal_conv1d_update` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+2026-10-18 22:14:32,089 latency INFO qwen0.8b cuda batch 32: 100.2 ms/decision
+
+Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 320/320 [00:00<00:00, 6431.93it/s]
+2026-10-18 22:14:54,592 latency INFO qwen2b cuda batch 32: 88.4 ms/decision
+
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]
+Fetching 2 files: 100%|██████████| 2/2 [00:00<00:00, 535.91it/s]
+
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 426/426 [00:00<00:00, 6292.76it/s]
+2026-10-18 22:15:39,606 latency INFO qwen4b cuda batch 32: 191.0 ms/decision
+
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]
+Loading weights:  30%|██▉       | 580/1951 [00:00<00:00, 5773.73it/s]
+Loading weights:  63%|██████▎   | 1236/1951 [00:00<00:00, 6234.41it/s]
+Loading weights: 100%|█████████▉| 1945/1951 [00:00<00:00, 6623.67it/s]
+Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 6466.00it/s]
+2026-10-18 22:16:02,819 latency INFO gemmaE2b cuda batch 32: 76.4 ms/decision
+
+Loading weights:   0%|          | 0/2076 [00:00<?, ?it/s]
+Loading weights:  35%|███▍      | 726/2076 [00:00<00:00, 7253.94it/s]
+Loading weights:  70%|██████▉   | 1452/2076 [00:00<00:00, 7144.81it/s]
+Loading weights: 100%|██████████| 2076/2076 [00:00<00:00, 7416.63it/s]
+2026-10-18 22:16:35,640 latency INFO gemmaE4b cuda batch 32: 118.9 ms/decision
